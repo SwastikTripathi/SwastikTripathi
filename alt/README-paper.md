@@ -11,19 +11,19 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
+| <img src="https://github.com/TriliumNext.png?size=40" width="18" height="18"> | TriliumNext/Trilium | [fix(export): encode spaces in Markdown link destinations](https://github.com/TriliumNext/Trilium/pull/12816) | Nov 29 |
+| <img src="https://github.com/TriliumNext.png?size=40" width="18" height="18"> | TriliumNext/Trilium | [fix(export): escape entity references and parenthesis list markers in Markdown](https://github.com/TriliumNext/Trilium/pull/12832) | Nov 29 |
 | <img src="https://github.com/visgl.png?size=40" width="18" height="18"> | visgl/math.gl | [feat(core): add parseUTF8NumberExact for Number()-exact UTF-8 parsing](https://github.com/visgl/math.gl/pull/761) | Nov 28 |
 | <img src="https://github.com/likec4.png?size=40" width="18" height="18"> | likec4/likec4 | [fix(language-server): check 'Diff has no changes' on the merged diff](https://github.com/likec4/likec4/pull/3632) | Nov 28 |
 | <img src="https://github.com/likec4.png?size=40" width="18" height="18"> | likec4/likec4 | [fix(core): match dynamic view steps by source path in compare views](https://github.com/likec4/likec4/pull/3633) | Nov 28 |
 | <img src="https://github.com/visgl.png?size=40" width="18" height="18"> | visgl/math.gl | [fix(core): keep mat4.lookAt valid when up is parallel to the line of sight](https://github.com/visgl/math.gl/pull/762) | Nov 27 |
 | <img src="https://github.com/BabylonJS.png?size=40" width="18" height="18"> | BabylonJS/Babylon.js | [Make Curve3.ArcThru3Points full circles end once on the first point](https://github.com/BabylonJS/Babylon.js/pull/19228) | Nov 27 |
-| <img src="https://github.com/jsxgraph.png?size=40" width="18" height="18"> | jsxgraph/jsxgraph | [Keep snapped slider values inside the slider range](https://github.com/jsxgraph/jsxgraph/pull/862) | Nov 27 |
-| <img src="https://github.com/raycast.png?size=40" width="18" height="18"> | raycast/extensions | [[System Monitor] Show sizes that round up to 1024 in the next unit](https://github.com/raycast/extensions/pull/34049) | Nov 27 |
 
 **Open pull requests**
 
 | | Project | Pull request | Opened | Review |
 |:-:|---|---|---|---|
-| <img src="https://github.com/excalidraw.png?size=40" width="18" height="18"> | excalidraw/excalidraw | [fix(editor): don't snap dragged frames to their children's old positions](https://github.com/excalidraw/excalidraw/pull/12166) | Sep 25 | Open |
+| <img src="https://github.com/excalidraw.png?size=40" width="18" height="18"> | excalidraw/excalidraw | [fix(editor): don't snap dragged frames to their children's old positions](https://github.com/excalidraw/excalidraw/pull/12166) | Sep 25 | Reviewing |
 | <img src="https://github.com/mermaid-js.png?size=40" width="18" height="18"> | mermaid-js/mermaid | [fix(xychart): label each bar series with its own values when showDataLabel is true](https://github.com/mermaid-js/mermaid/pull/8521) | Oct 23 | Approved |
 | <img src="https://github.com/mermaid-js.png?size=40" width="18" height="18"> | mermaid-js/mermaid | [fix(commonDb): decode HTML entities in title and accessibility text](https://github.com/mermaid-js/mermaid/pull/8560) | Oct 26 | Approved |
 | <img src="https://github.com/chartjs.png?size=40" width="18" height="18"> | chartjs/Chart.js | [fix: do not add a decimal to tick labels for floating point error in the step](https://github.com/chartjs/Chart.js/pull/12543) | Nov 27 | Reviewing |
@@ -37,4 +37,4 @@
 <sub>Click, write a short note if you like, and press <b>Create</b>. A GitHub Action puts your star in the sky within a minute; notes appear once I've read them.</sub></p>
 
 
-<p align="center"><sub>Rebuilt every six hours from the GitHub API by <a href="../build/build.py">build/build.py</a> · last rebuilt Nov 29, 2026 · also in the <a href="../alt/README-classy.md">classy</a> and <a href="../alt/README-retro.md">retro</a> and <a href="../README.md">github</a> editions</sub></p>
+<p align="center"><sub>Rebuilt every six hours from the GitHub API by <a href="../build/build.py">build/build.py</a> · last rebuilt Nov 30, 2026 · also in the <a href="../alt/README-classy.md">classy</a> and <a href="../alt/README-retro.md">retro</a> and <a href="../README.md">github</a> editions</sub></p>
