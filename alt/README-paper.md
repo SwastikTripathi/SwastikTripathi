@@ -11,13 +11,13 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
+| <img src="https://github.com/BabylonJS.png?size=40" width="18" height="18"> | BabylonJS/Babylon.js | [Keep BezierCurve.Interpolate finite where the curve's x slope is 0](https://github.com/BabylonJS/Babylon.js/pull/19178) | Dec 2 |
 | <img src="https://github.com/phaserjs.png?size=40" width="18" height="18"> | phaserjs/phaser | [Fix RGBStringToColor ignoring an alpha without a leading zero](https://github.com/phaserjs/phaser/pull/7424) | Dec 1 |
 | <img src="https://github.com/flame-engine.png?size=40" width="18" height="18"> | flame-engine/flame | [fix: Find intersections of long line segments with 32-bit vectors](https://github.com/flame-engine/flame/pull/4243) | Dec 1 |
 | <img src="https://github.com/BabylonJS.png?size=40" width="18" height="18"> | BabylonJS/Babylon.js | [Keep the level 0 size of uncompressed mipmapped KTX2 textures](https://github.com/BabylonJS/Babylon.js/pull/19230) | Nov 30 |
 | <img src="https://github.com/apple.png?size=40" width="18" height="18"> | apple/swift-collections | [[BasicContainers] Keep the items RigidArray copied before an Iterable source throws](https://github.com/apple/swift-collections/pull/880) | Nov 30 |
 | <img src="https://github.com/apple.png?size=40" width="18" height="18"> | apple/swift-collections | [[BasicContainers] Don't leak a zero-capacity allocation in RigidArray.setCapacity(0)](https://github.com/apple/swift-collections/pull/878) | Nov 30 |
 | <img src="https://github.com/apple.png?size=40" width="18" height="18"> | apple/swift-collections | [[HashTreeCollections] Keep self's instances in TreeSet.union](https://github.com/apple/swift-collections/pull/879) | Nov 30 |
-| <img src="https://github.com/TriliumNext.png?size=40" width="18" height="18"> | TriliumNext/Trilium | [fix(export): encode spaces in Markdown link destinations](https://github.com/TriliumNext/Trilium/pull/12816) | Nov 29 |
 
 **Open pull requests**
 
@@ -37,4 +37,4 @@
 <sub>Click, write a short note if you like, and press <b>Create</b>. A GitHub Action puts your star in the sky within a minute; notes appear once I've read them.</sub></p>
 
 
-<p align="center"><sub>Rebuilt every six hours from the GitHub API by <a href="../build/build.py">build/build.py</a> · last rebuilt Dec 2, 2026 · also in the <a href="../alt/README-classy.md">classy</a> and <a href="../alt/README-retro.md">retro</a> and <a href="../README.md">github</a> editions</sub></p>
+<p align="center"><sub>Rebuilt every six hours from the GitHub API by <a href="../build/build.py">build/build.py</a> · last rebuilt Dec 3, 2026 · also in the <a href="../alt/README-classy.md">classy</a> and <a href="../alt/README-retro.md">retro</a> and <a href="../README.md">github</a> editions</sub></p>
