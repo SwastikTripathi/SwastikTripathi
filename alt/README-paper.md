@@ -11,13 +11,13 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
+| <img src="https://github.com/antvis.png?size=40" width="18" height="18"> | antvis/util | [fix(path): keep half-circle arcs from giving NaN length and bounds](https://github.com/antvis/util/pull/137) | Dec 9 |
+| <img src="https://github.com/playcanvas.png?size=40" width="18" height="18"> | playcanvas/engine | [Take path.getExtension from the last path segment only](https://github.com/playcanvas/engine/pull/10065) | Dec 9 |
+| <img src="https://github.com/jsxgraph.png?size=40" width="18" height="18"> | jsxgraph/jsxgraph | [Make JXG.Math.nthroot exact for perfect powers](https://github.com/jsxgraph/jsxgraph/pull/872) | Dec 9 |
 | <img src="https://github.com/szimek.png?size=40" width="18" height="18"> | szimek/signature_pad | [fix: draw the last segment of each stroke](https://github.com/szimek/signature_pad/pull/928) | Dec 8 |
 | <img src="https://github.com/BabylonJS.png?size=40" width="18" height="18"> | BabylonJS/Babylon.js | [Fix Path2 curves repeating their start point](https://github.com/BabylonJS/Babylon.js/pull/19352) | Dec 8 |
 | <img src="https://github.com/antvis.png?size=40" width="18" height="18"> | antvis/G6 | [fix(utils): round polyline corners with the real segment lengths](https://github.com/antvis/G6/pull/7702) | Dec 8 |
 | <img src="https://github.com/un-ts.png?size=40" width="18" height="18"> | un-ts/eslint-plugin-import-x | [fix(order): keep line breaks when moving an import that shares its line](https://github.com/un-ts/eslint-plugin-import-x/pull/638) | Dec 8 |
-| <img src="https://github.com/jsxgraph.png?size=40" width="18" height="18"> | jsxgraph/jsxgraph | [Fix Numerics.polzeros throwing when only a constant is left](https://github.com/jsxgraph/jsxgraph/pull/871) | Dec 8 |
-| <img src="https://github.com/jsxgraph.png?size=40" width="18" height="18"> | jsxgraph/jsxgraph | [Fix bin width and range in Statistics.histogram](https://github.com/jsxgraph/jsxgraph/pull/870) | Dec 8 |
-| <img src="https://github.com/jsxgraph.png?size=40" width="18" height="18"> | jsxgraph/jsxgraph | [Round negative halves away from zero in JXG.toFixed](https://github.com/jsxgraph/jsxgraph/pull/869) | Dec 8 |
 
 **Open pull requests**
 
@@ -37,4 +37,4 @@
 <sub>Click, write a short note if you like, and press <b>Create</b>. A GitHub Action puts your star in the sky within a minute; notes appear once I've read them.</sub></p>
 
 
-<p align="center"><sub>Rebuilt every six hours from the GitHub API by <a href="../build/build.py">build/build.py</a> · last rebuilt Dec 8, 2026 · also in the <a href="../alt/README-classy.md">classy</a> and <a href="../alt/README-retro.md">retro</a> and <a href="../README.md">github</a> editions</sub></p>
+<p align="center"><sub>Rebuilt every six hours from the GitHub API by <a href="../build/build.py">build/build.py</a> · last rebuilt Dec 9, 2026 · also in the <a href="../alt/README-classy.md">classy</a> and <a href="../alt/README-retro.md">retro</a> and <a href="../README.md">github</a> editions</sub></p>
