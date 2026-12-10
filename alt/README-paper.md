@@ -11,19 +11,19 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
+| <img src="https://github.com/antvis.png?size=40" width="18" height="18"> | antvis/X6 | [fix(geometry): keep every curve of arcs over 120 degrees in normalizePathData](https://github.com/antvis/X6/pull/5120) | Dec 10 |
 | <img src="https://github.com/antvis.png?size=40" width="18" height="18"> | antvis/util | [fix(path): keep half-circle arcs from giving NaN length and bounds](https://github.com/antvis/util/pull/137) | Dec 9 |
 | <img src="https://github.com/playcanvas.png?size=40" width="18" height="18"> | playcanvas/engine | [Take path.getExtension from the last path segment only](https://github.com/playcanvas/engine/pull/10065) | Dec 9 |
 | <img src="https://github.com/jsxgraph.png?size=40" width="18" height="18"> | jsxgraph/jsxgraph | [Make JXG.Math.nthroot exact for perfect powers](https://github.com/jsxgraph/jsxgraph/pull/872) | Dec 9 |
 | <img src="https://github.com/szimek.png?size=40" width="18" height="18"> | szimek/signature_pad | [fix: draw the last segment of each stroke](https://github.com/szimek/signature_pad/pull/928) | Dec 8 |
 | <img src="https://github.com/BabylonJS.png?size=40" width="18" height="18"> | BabylonJS/Babylon.js | [Fix Path2 curves repeating their start point](https://github.com/BabylonJS/Babylon.js/pull/19352) | Dec 8 |
 | <img src="https://github.com/antvis.png?size=40" width="18" height="18"> | antvis/G6 | [fix(utils): round polyline corners with the real segment lengths](https://github.com/antvis/G6/pull/7702) | Dec 8 |
-| <img src="https://github.com/un-ts.png?size=40" width="18" height="18"> | un-ts/eslint-plugin-import-x | [fix(order): keep line breaks when moving an import that shares its line](https://github.com/un-ts/eslint-plugin-import-x/pull/638) | Dec 8 |
 
 **Open pull requests**
 
 | | Project | Pull request | Opened | Review |
 |:-:|---|---|---|---|
-| <img src="https://github.com/excalidraw.png?size=40" width="18" height="18"> | excalidraw/excalidraw | [fix(editor): don't snap dragged frames to their children's old positions](https://github.com/excalidraw/excalidraw/pull/12166) | Sep 25 | Reviewing |
+| <img src="https://github.com/excalidraw.png?size=40" width="18" height="18"> | excalidraw/excalidraw | [fix(editor): don't snap dragged frames to their children's old positions](https://github.com/excalidraw/excalidraw/pull/12166) | Sep 25 | Open |
 | <img src="https://github.com/mermaid-js.png?size=40" width="18" height="18"> | mermaid-js/mermaid | [fix(venn): allow identifiers starting with keyword prefixes followed by a hyphen](https://github.com/mermaid-js/mermaid/pull/8561) | Oct 26 | Open |
 | <img src="https://github.com/mermaid-js.png?size=40" width="18" height="18"> | mermaid-js/mermaid | [fix(venn): reject bare `title` with only a newline after it](https://github.com/mermaid-js/mermaid/pull/8562) | Oct 26 | Open |
 | <img src="https://github.com/chartjs.png?size=40" width="18" height="18"> | chartjs/Chart.js | [fix: do not add a decimal to tick labels for floating point error in the step](https://github.com/chartjs/Chart.js/pull/12543) | Nov 27 | Reviewing |
@@ -37,4 +37,4 @@
 <sub>Click, write a short note if you like, and press <b>Create</b>. A GitHub Action puts your star in the sky within a minute; notes appear once I've read them.</sub></p>
 
 
-<p align="center"><sub>Rebuilt every six hours from the GitHub API by <a href="../build/build.py">build/build.py</a> · last rebuilt Dec 9, 2026 · also in the <a href="../alt/README-classy.md">classy</a> and <a href="../alt/README-retro.md">retro</a> and <a href="../README.md">github</a> editions</sub></p>
+<p align="center"><sub>Rebuilt every six hours from the GitHub API by <a href="../build/build.py">build/build.py</a> · last rebuilt Dec 10, 2026 · also in the <a href="../alt/README-classy.md">classy</a> and <a href="../alt/README-retro.md">retro</a> and <a href="../README.md">github</a> editions</sub></p>
