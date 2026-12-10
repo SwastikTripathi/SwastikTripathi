@@ -11,13 +11,13 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
+| <img src="https://github.com/svgdotjs.png?size=40" width="18" height="18"> | svgdotjs/svg.js | [Parse rgb() colors with decimal or percentage components](https://github.com/svgdotjs/svg.js/pull/1346) | Dec 10 |
+| <img src="https://github.com/un-ts.png?size=40" width="18" height="18"> | un-ts/eslint-plugin-import-x | [fix(order): move the comments directly above an import with it](https://github.com/un-ts/eslint-plugin-import-x/pull/635) | Dec 10 |
+| <img src="https://github.com/nicolargo.png?size=40" width="18" height="18"> | nicolargo/glances | [fix(quicklook): keep the panel when psutil.cpu_freq() raises SystemError](https://github.com/nicolargo/glances/pull/3915) | Dec 10 |
 | <img src="https://github.com/antvis.png?size=40" width="18" height="18"> | antvis/X6 | [fix(geometry): keep every curve of arcs over 120 degrees in normalizePathData](https://github.com/antvis/X6/pull/5120) | Dec 10 |
 | <img src="https://github.com/antvis.png?size=40" width="18" height="18"> | antvis/util | [fix(path): keep half-circle arcs from giving NaN length and bounds](https://github.com/antvis/util/pull/137) | Dec 9 |
 | <img src="https://github.com/playcanvas.png?size=40" width="18" height="18"> | playcanvas/engine | [Take path.getExtension from the last path segment only](https://github.com/playcanvas/engine/pull/10065) | Dec 9 |
 | <img src="https://github.com/jsxgraph.png?size=40" width="18" height="18"> | jsxgraph/jsxgraph | [Make JXG.Math.nthroot exact for perfect powers](https://github.com/jsxgraph/jsxgraph/pull/872) | Dec 9 |
-| <img src="https://github.com/szimek.png?size=40" width="18" height="18"> | szimek/signature_pad | [fix: draw the last segment of each stroke](https://github.com/szimek/signature_pad/pull/928) | Dec 8 |
-| <img src="https://github.com/BabylonJS.png?size=40" width="18" height="18"> | BabylonJS/Babylon.js | [Fix Path2 curves repeating their start point](https://github.com/BabylonJS/Babylon.js/pull/19352) | Dec 8 |
-| <img src="https://github.com/antvis.png?size=40" width="18" height="18"> | antvis/G6 | [fix(utils): round polyline corners with the real segment lengths](https://github.com/antvis/G6/pull/7702) | Dec 8 |
 
 **Open pull requests**
 
