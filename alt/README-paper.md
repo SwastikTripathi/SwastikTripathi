@@ -11,13 +11,13 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
+| <img src="https://github.com/un-ts.png?size=40" width="18" height="18"> | un-ts/eslint-plugin-import-x | [fix(no-useless-path-segments): report index with an unconfigured extension](https://github.com/un-ts/eslint-plugin-import-x/pull/673) | Dec 11 |
+| <img src="https://github.com/apexcharts.png?size=40" width="18" height="18"> | apexcharts/apexcharts.js | [fix(scales): snap log of exact powers of the base to an integer](https://github.com/apexcharts/apexcharts.js/pull/5443) | Dec 11 |
 | <img src="https://github.com/svgdotjs.png?size=40" width="18" height="18"> | svgdotjs/svg.js | [Parse rgb() colors with decimal or percentage components](https://github.com/svgdotjs/svg.js/pull/1346) | Dec 10 |
 | <img src="https://github.com/un-ts.png?size=40" width="18" height="18"> | un-ts/eslint-plugin-import-x | [fix(order): move the comments directly above an import with it](https://github.com/un-ts/eslint-plugin-import-x/pull/635) | Dec 10 |
 | <img src="https://github.com/nicolargo.png?size=40" width="18" height="18"> | nicolargo/glances | [fix(quicklook): keep the panel when psutil.cpu_freq() raises SystemError](https://github.com/nicolargo/glances/pull/3915) | Dec 10 |
 | <img src="https://github.com/antvis.png?size=40" width="18" height="18"> | antvis/X6 | [fix(geometry): keep every curve of arcs over 120 degrees in normalizePathData](https://github.com/antvis/X6/pull/5120) | Dec 10 |
 | <img src="https://github.com/antvis.png?size=40" width="18" height="18"> | antvis/util | [fix(path): keep half-circle arcs from giving NaN length and bounds](https://github.com/antvis/util/pull/137) | Dec 9 |
-| <img src="https://github.com/playcanvas.png?size=40" width="18" height="18"> | playcanvas/engine | [Take path.getExtension from the last path segment only](https://github.com/playcanvas/engine/pull/10065) | Dec 9 |
-| <img src="https://github.com/jsxgraph.png?size=40" width="18" height="18"> | jsxgraph/jsxgraph | [Make JXG.Math.nthroot exact for perfect powers](https://github.com/jsxgraph/jsxgraph/pull/872) | Dec 9 |
 
 **Open pull requests**
 
@@ -37,4 +37,4 @@
 <sub>Click, write a short note if you like, and press <b>Create</b>. A GitHub Action puts your star in the sky within a minute; notes appear once I've read them.</sub></p>
 
 
-<p align="center"><sub>Rebuilt every six hours from the GitHub API by <a href="../build/build.py">build/build.py</a> · last rebuilt Dec 10, 2026 · also in the <a href="../alt/README-classy.md">classy</a> and <a href="../alt/README-retro.md">retro</a> and <a href="../README.md">github</a> editions</sub></p>
+<p align="center"><sub>Rebuilt every six hours from the GitHub API by <a href="../build/build.py">build/build.py</a> · last rebuilt Dec 11, 2026 · also in the <a href="../alt/README-classy.md">classy</a> and <a href="../alt/README-retro.md">retro</a> and <a href="../README.md">github</a> editions</sub></p>
