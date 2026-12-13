@@ -11,13 +11,13 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
+| <img src="https://github.com/likec4.png?size=40" width="18" height="18"> | likec4/likec4 | [fix(language-server): indent a comment after a link without a title like the link](https://github.com/likec4/likec4/pull/3700) | Dec 12 |
+| <img src="https://github.com/plantuml.png?size=40" width="18" height="18"> | plantuml/plantuml | [🐛 regex: an operator with a missing operand is a parse error, not a crash](https://github.com/plantuml/plantuml/pull/3121) | Dec 12 |
+| <img src="https://github.com/melonjs.png?size=40" width="18" height="18"> | melonjs/melonJS | [Ray3d: parallel tests relative to the size of the normal and the direction](https://github.com/melonjs/melonJS/pull/1936) | Dec 12 |
 | <img src="https://github.com/likec4.png?size=40" width="18" height="18"> | likec4/likec4 | [fix(generators): escape every $ in D2 labels](https://github.com/likec4/likec4/pull/3689) | Dec 12 |
 | <img src="https://github.com/apple.png?size=40" width="18" height="18"> | apple/swift-collections | [Invalidate SortedDictionary indices on cursor writes, and keep the root when modifyValue throws](https://github.com/apple/swift-collections/pull/905) | Dec 12 |
 | <img src="https://github.com/apple.png?size=40" width="18" height="18"> | apple/swift-collections | [[HashTreeCollections] Test merges into shared storage and fixtures at the last hash level](https://github.com/apple/swift-collections/pull/909) | Dec 12 |
 | <img src="https://github.com/apple.png?size=40" width="18" height="18"> | apple/swift-collections | [Bring out-of-date doc comments in line with the code](https://github.com/apple/swift-collections/pull/906) | Dec 12 |
-| <img src="https://github.com/melonjs.png?size=40" width="18" height="18"> | melonjs/melonJS | [Tween: a tween ends exactly on its target value, Back and Sinusoidal easings included](https://github.com/melonjs/melonJS/pull/1932) | Dec 12 |
-| <img src="https://github.com/un-ts.png?size=40" width="18" height="18"> | un-ts/eslint-plugin-import-x | [fix(no-useless-path-segments): report index with an unconfigured extension](https://github.com/un-ts/eslint-plugin-import-x/pull/673) | Dec 11 |
-| <img src="https://github.com/apexcharts.png?size=40" width="18" height="18"> | apexcharts/apexcharts.js | [fix(scales): snap log of exact powers of the base to an integer](https://github.com/apexcharts/apexcharts.js/pull/5443) | Dec 11 |
 
 **Open pull requests**
 
@@ -37,4 +37,4 @@
 <sub>Click, write a short note if you like, and press <b>Create</b>. A GitHub Action puts your star in the sky within a minute; notes appear once I've read them.</sub></p>
 
 
-<p align="center"><sub>Rebuilt every six hours from the GitHub API by <a href="../build/build.py">build/build.py</a> · last rebuilt Dec 12, 2026 · also in the <a href="../alt/README-classy.md">classy</a> and <a href="../alt/README-retro.md">retro</a> and <a href="../README.md">github</a> editions</sub></p>
+<p align="center"><sub>Rebuilt every six hours from the GitHub API by <a href="../build/build.py">build/build.py</a> · last rebuilt Dec 13, 2026 · also in the <a href="../alt/README-classy.md">classy</a> and <a href="../alt/README-retro.md">retro</a> and <a href="../README.md">github</a> editions</sub></p>
