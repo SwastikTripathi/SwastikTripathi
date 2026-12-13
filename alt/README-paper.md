@@ -11,13 +11,13 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
-| <img src="https://github.com/likec4.png?size=40" width="18" height="18"> | likec4/likec4 | [fix(language-server): indent a comment after a link without a title like the link](https://github.com/likec4/likec4/pull/3700) | Dec 12 |
-| <img src="https://github.com/plantuml.png?size=40" width="18" height="18"> | plantuml/plantuml | [🐛 regex: an operator with a missing operand is a parse error, not a crash](https://github.com/plantuml/plantuml/pull/3121) | Dec 12 |
-| <img src="https://github.com/melonjs.png?size=40" width="18" height="18"> | melonjs/melonJS | [Ray3d: parallel tests relative to the size of the normal and the direction](https://github.com/melonjs/melonJS/pull/1936) | Dec 12 |
-| <img src="https://github.com/likec4.png?size=40" width="18" height="18"> | likec4/likec4 | [fix(generators): escape every $ in D2 labels](https://github.com/likec4/likec4/pull/3689) | Dec 12 |
-| <img src="https://github.com/apple.png?size=40" width="18" height="18"> | apple/swift-collections | [Invalidate SortedDictionary indices on cursor writes, and keep the root when modifyValue throws](https://github.com/apple/swift-collections/pull/905) | Dec 12 |
-| <img src="https://github.com/apple.png?size=40" width="18" height="18"> | apple/swift-collections | [[HashTreeCollections] Test merges into shared storage and fixtures at the last hash level](https://github.com/apple/swift-collections/pull/909) | Dec 12 |
-| <img src="https://github.com/apple.png?size=40" width="18" height="18"> | apple/swift-collections | [Bring out-of-date doc comments in line with the code](https://github.com/apple/swift-collections/pull/906) | Dec 12 |
+| <img src="https://github.com/apexcharts.png?size=40" width="18" height="18"> | apexcharts/apexcharts.js | [fix(scales): make the zero tick exactly zero on fractional-step y axes](https://github.com/apexcharts/apexcharts.js/pull/5474) | Dec 13 |
+| <img src="https://github.com/melonjs.png?size=40" width="18" height="18"> | melonjs/melonJS | [UISlider: show the decimals of min in the default value text](https://github.com/melonjs/melonJS/pull/1940) | Dec 13 |
+| <img src="https://github.com/plantuml.png?size=40" width="18" height="18"> | plantuml/plantuml | [🐛 chen: read the subclass symbol in any case (u is a union, D is disjoint)](https://github.com/plantuml/plantuml/pull/3117) | Dec 13 |
+| <img src="https://github.com/plantuml.png?size=40" width="18" height="18"> | plantuml/plantuml | [🐛 chen: accept ENTITY / RELATIONSHIP in any case instead of crashing](https://github.com/plantuml/plantuml/pull/3116) | Dec 13 |
+| <img src="https://github.com/plantuml.png?size=40" width="18" height="18"> | plantuml/plantuml | [🐛 timing: unknown time label in break, @ and highlight is an error, not a crash](https://github.com/plantuml/plantuml/pull/3115) | Dec 13 |
+| <img src="https://github.com/plantuml.png?size=40" width="18" height="18"> | plantuml/plantuml | [🐛 timing: a state, state definition or constraint on a clock is an error, not a crash](https://github.com/plantuml/plantuml/pull/3118) | Dec 13 |
+| <img src="https://github.com/keplergl.png?size=40" width="18" height="18"> | keplergl/kepler.gl | [fix(filters): keep numeric filter domain bounds that are already on a step](https://github.com/keplergl/kepler.gl/pull/4721) | Dec 13 |
 
 **Open pull requests**
 
@@ -28,8 +28,8 @@
 | <img src="https://github.com/mermaid-js.png?size=40" width="18" height="18"> | mermaid-js/mermaid | [fix(venn): reject bare `title` with only a newline after it](https://github.com/mermaid-js/mermaid/pull/8562) | Oct 26 | Open |
 | <img src="https://github.com/chartjs.png?size=40" width="18" height="18"> | chartjs/Chart.js | [fix: do not add a decimal to tick labels for floating point error in the step](https://github.com/chartjs/Chart.js/pull/12543) | Nov 27 | Reviewing |
 | <img src="https://github.com/usememos.png?size=40" width="18" height="18"> | usememos/memos | [fix(web): show 1.0 MB instead of 1024.0 KB at file size unit boundaries](https://github.com/usememos/memos/pull/6560) | Nov 14 | Reviewing |
+| <img src="https://github.com/ionic-team.png?size=40" width="18" height="18"> | ionic-team/ionic-framework | [fix(range): render the tick at max when the step has decimals](https://github.com/ionic-team/ionic-framework/pull/31947) | Dec 13 | Reviewing |
 | <img src="https://github.com/pixijs.png?size=40" width="18" height="18"> | pixijs/pixijs | [fix: keep roundShape corners from turning NaN at right angles](https://github.com/pixijs/pixijs/pull/12442) | Nov 21 | Reviewing |
-| <img src="https://github.com/pixijs.png?size=40" width="18" height="18"> | pixijs/pixijs | [fix: continue a path from the start of the subpath after closePath](https://github.com/pixijs/pixijs/pull/12443) | Nov 21 | Reviewing |
 
 </details>
 
