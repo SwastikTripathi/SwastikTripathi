@@ -11,13 +11,13 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
+| <img src="https://github.com/likec4.png?size=40" width="18" height="18"> | likec4/likec4 | [fix(language-server): format the body of extend on a relationship](https://github.com/likec4/likec4/pull/3703) | Dec 16 |
+| <img src="https://github.com/likec4.png?size=40" width="18" height="18"> | likec4/likec4 | [fix(language-server): indent comments in multiline include/exclude lists like the items](https://github.com/likec4/likec4/pull/3702) | Dec 16 |
+| <img src="https://github.com/playcanvas.png?size=40" width="18" height="18"> | playcanvas/engine | [Read CSS shorthand hex strings in Color.fromString](https://github.com/playcanvas/engine/pull/10321) | Dec 16 |
+| <img src="https://github.com/radix-ng.png?size=40" width="18" height="18"> | radix-ng/primitives | [fix(core): keep the decimals of min and exponent steps in snapValueToStep](https://github.com/radix-ng/primitives/pull/471) | Dec 16 |
 | <img src="https://github.com/BabylonJS.png?size=40" width="18" height="18"> | BabylonJS/Babylon.js | [Curve3.ArcThru3Points: keep arcs of nearly a full turn](https://github.com/BabylonJS/Babylon.js/pull/19367) | Dec 15 |
 | <img src="https://github.com/chartist-js.png?size=40" width="18" height="18"> | chartist-js/chartist | [fix(chartist): read the order of magnitude of a power of ten exactly](https://github.com/chartist-js/chartist/pull/1557) | Dec 15 |
 | <img src="https://github.com/BabylonJS.png?size=40" width="18" height="18"> | BabylonJS/Babylon.js | [Fix Arc2 taking the short way round when the arc is past half a turn at its mid point](https://github.com/BabylonJS/Babylon.js/pull/19359) | Dec 15 |
-| <img src="https://github.com/keplergl.png?size=40" width="18" height="18"> | keplergl/kepler.gl | [fix(utils): round and clamp channels in rgbToHex](https://github.com/keplergl/kepler.gl/pull/4760) | Dec 15 |
-| <img src="https://github.com/BabylonJS.png?size=40" width="18" height="18"> | BabylonJS/Babylon.js | [GUI Slider: snap steps from minimum and drop float noise](https://github.com/BabylonJS/Babylon.js/pull/19361) | Dec 15 |
-| <img src="https://github.com/chakra-ui.png?size=40" width="18" height="18"> | chakra-ui/zag | [fix(utils): keep a fractional min's decimals when snapping to a step](https://github.com/chakra-ui/zag/pull/3799) | Dec 15 |
-| <img src="https://github.com/un-ts.png?size=40" width="18" height="18"> | un-ts/eslint-plugin-import-x | [fix(avoid-barrel-files): don't treat a default-exported object of literal values as a barrel](https://github.com/un-ts/eslint-plugin-import-x/pull/681) | Dec 14 |
 
 **Open pull requests**
 
