@@ -11,13 +11,13 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
+| <img src="https://github.com/BabylonJS.png?size=40" width="18" height="18"> | BabylonJS/Babylon.js | [Curve3.ArcThru3Points: keep arcs of nearly a full turn](https://github.com/BabylonJS/Babylon.js/pull/19367) | Dec 15 |
+| <img src="https://github.com/chartist-js.png?size=40" width="18" height="18"> | chartist-js/chartist | [fix(chartist): read the order of magnitude of a power of ten exactly](https://github.com/chartist-js/chartist/pull/1557) | Dec 15 |
+| <img src="https://github.com/BabylonJS.png?size=40" width="18" height="18"> | BabylonJS/Babylon.js | [Fix Arc2 taking the short way round when the arc is past half a turn at its mid point](https://github.com/BabylonJS/Babylon.js/pull/19359) | Dec 15 |
+| <img src="https://github.com/keplergl.png?size=40" width="18" height="18"> | keplergl/kepler.gl | [fix(utils): round and clamp channels in rgbToHex](https://github.com/keplergl/kepler.gl/pull/4760) | Dec 15 |
 | <img src="https://github.com/BabylonJS.png?size=40" width="18" height="18"> | BabylonJS/Babylon.js | [GUI Slider: snap steps from minimum and drop float noise](https://github.com/BabylonJS/Babylon.js/pull/19361) | Dec 15 |
 | <img src="https://github.com/chakra-ui.png?size=40" width="18" height="18"> | chakra-ui/zag | [fix(utils): keep a fractional min's decimals when snapping to a step](https://github.com/chakra-ui/zag/pull/3799) | Dec 15 |
 | <img src="https://github.com/un-ts.png?size=40" width="18" height="18"> | un-ts/eslint-plugin-import-x | [fix(avoid-barrel-files): don't treat a default-exported object of literal values as a barrel](https://github.com/un-ts/eslint-plugin-import-x/pull/681) | Dec 14 |
-| <img src="https://github.com/kobaltedev.png?size=40" width="18" height="18"> | kobaltedev/kobalte | [fix(slider): keep a fractional minValue's decimals when snapping to a step](https://github.com/kobaltedev/kobalte/pull/882) | Dec 14 |
-| <img src="https://github.com/melonjs.png?size=40" width="18" height="18"> | melonjs/melonJS | [Color: parse CSS color names in any case, transparent, and rgb() with spaces](https://github.com/melonjs/melonJS/pull/1945) | Dec 14 |
-| <img src="https://github.com/antvis.png?size=40" width="18" height="18"> | antvis/util | [fix(path): start commands after Z at the start of the subpath](https://github.com/antvis/util/pull/138) | Dec 14 |
-| <img src="https://github.com/un-ts.png?size=40" width="18" height="18"> | un-ts/eslint-plugin-import-x | [fix(avoid-barrel-files): count each name a destructuring declaration binds as a declaration](https://github.com/un-ts/eslint-plugin-import-x/pull/682) | Dec 14 |
 
 **Open pull requests**
 
@@ -37,4 +37,4 @@
 <sub>Click, write a short note if you like, and press <b>Create</b>. A GitHub Action puts your star in the sky within a minute; notes appear once I've read them.</sub></p>
 
 
-<p align="center"><sub>Rebuilt every six hours from the GitHub API by <a href="../build/build.py">build/build.py</a> · last rebuilt Dec 15, 2026 · also in the <a href="../alt/README-classy.md">classy</a> and <a href="../alt/README-retro.md">retro</a> and <a href="../README.md">github</a> editions</sub></p>
+<p align="center"><sub>Rebuilt every six hours from the GitHub API by <a href="../build/build.py">build/build.py</a> · last rebuilt Dec 16, 2026 · also in the <a href="../alt/README-classy.md">classy</a> and <a href="../alt/README-retro.md">retro</a> and <a href="../README.md">github</a> editions</sub></p>
