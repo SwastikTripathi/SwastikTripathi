@@ -11,13 +11,13 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
+| <img src="https://github.com/TriliumNext.png?size=40" width="18" height="18"> | TriliumNext/Trilium | [fix(markdown): keep dollar signs in text from turning into math on a round trip](https://github.com/TriliumNext/Trilium/pull/13146) | Dec 17 |
+| <img src="https://github.com/plantuml.png?size=40" width="18" height="18"> | plantuml/plantuml | [🐛 timing: draw an analog with an empty range, and refuse a tick interval of 0](https://github.com/plantuml/plantuml/pull/3143) | Dec 17 |
+| <img src="https://github.com/apexcharts.png?size=40" width="18" height="18"> | apexcharts/apexcharts.js | [fix(scales): no extra tick when data sits on a fractional step](https://github.com/apexcharts/apexcharts.js/pull/5475) | Dec 17 |
+| <img src="https://github.com/svgdotjs.png?size=40" width="18" height="18"> | svgdotjs/svg.js | [Return CIE XYZ values from Color.xyz()](https://github.com/svgdotjs/svg.js/pull/1349) | Dec 17 |
+| <img src="https://github.com/apexcharts.png?size=40" width="18" height="18"> | apexcharts/apexcharts.js | [fix(fill): read a percentage rgba() alpha and an rgba() without one](https://github.com/apexcharts/apexcharts.js/pull/5478) | Dec 17 |
 | <img src="https://github.com/plantuml.png?size=40" width="18" height="18"> | plantuml/plantuml | [🐛 chart: refuse a pie or square whose values add up past the largest double](https://github.com/plantuml/plantuml/pull/3142) | Dec 17 |
 | <img src="https://github.com/keplergl.png?size=40" width="18" height="18"> | keplergl/kepler.gl | [fix(utils): round numbers in exponent form in roundToFour](https://github.com/keplergl/kepler.gl/pull/4809) | Dec 17 |
-| <img src="https://github.com/likec4.png?size=40" width="18" height="18"> | likec4/likec4 | [fix(language-server): indent tab-indented comments like the code around them](https://github.com/likec4/likec4/pull/3719) | Dec 17 |
-| <img src="https://github.com/BabylonJS.png?size=40" width="18" height="18"> | BabylonJS/Babylon.js | [Fix Path2.isPointInside counting a vertex on the ray twice](https://github.com/BabylonJS/Babylon.js/pull/19353) | Dec 17 |
-| <img src="https://github.com/jsxgraph.png?size=40" width="18" height="18"> | jsxgraph/jsxgraph | [Round snapped slider values to the decimals of snapWidth and min](https://github.com/jsxgraph/jsxgraph/pull/875) | Dec 17 |
-| <img src="https://github.com/jsxgraph.png?size=40" width="18" height="18"> | jsxgraph/jsxgraph | [Return '0' from JXG.trimNumber for an all-zero number](https://github.com/jsxgraph/jsxgraph/pull/874) | Dec 17 |
-| <img src="https://github.com/melonjs.png?size=40" width="18" height="18"> | melonjs/melonJS | [Color: wrap a hue of any number of turns in setHSL and setHSV](https://github.com/melonjs/melonJS/pull/1958) | Dec 17 |
 
 **Open pull requests**
 
