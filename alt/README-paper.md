@@ -11,13 +11,13 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
-| <img src="https://github.com/likec4.png?size=40" width="18" height="18"> | likec4/likec4 | [fix(language-server): format the body of extend on a relationship](https://github.com/likec4/likec4/pull/3703) | Dec 16 |
-| <img src="https://github.com/likec4.png?size=40" width="18" height="18"> | likec4/likec4 | [fix(language-server): indent comments in multiline include/exclude lists like the items](https://github.com/likec4/likec4/pull/3702) | Dec 16 |
-| <img src="https://github.com/playcanvas.png?size=40" width="18" height="18"> | playcanvas/engine | [Read CSS shorthand hex strings in Color.fromString](https://github.com/playcanvas/engine/pull/10321) | Dec 16 |
-| <img src="https://github.com/radix-ng.png?size=40" width="18" height="18"> | radix-ng/primitives | [fix(core): keep the decimals of min and exponent steps in snapValueToStep](https://github.com/radix-ng/primitives/pull/471) | Dec 16 |
-| <img src="https://github.com/BabylonJS.png?size=40" width="18" height="18"> | BabylonJS/Babylon.js | [Curve3.ArcThru3Points: keep arcs of nearly a full turn](https://github.com/BabylonJS/Babylon.js/pull/19367) | Dec 15 |
-| <img src="https://github.com/chartist-js.png?size=40" width="18" height="18"> | chartist-js/chartist | [fix(chartist): read the order of magnitude of a power of ten exactly](https://github.com/chartist-js/chartist/pull/1557) | Dec 15 |
-| <img src="https://github.com/BabylonJS.png?size=40" width="18" height="18"> | BabylonJS/Babylon.js | [Fix Arc2 taking the short way round when the arc is past half a turn at its mid point](https://github.com/BabylonJS/Babylon.js/pull/19359) | Dec 15 |
+| <img src="https://github.com/plantuml.png?size=40" width="18" height="18"> | plantuml/plantuml | [🐛 chart: refuse a pie or square whose values add up past the largest double](https://github.com/plantuml/plantuml/pull/3142) | Dec 17 |
+| <img src="https://github.com/keplergl.png?size=40" width="18" height="18"> | keplergl/kepler.gl | [fix(utils): round numbers in exponent form in roundToFour](https://github.com/keplergl/kepler.gl/pull/4809) | Dec 17 |
+| <img src="https://github.com/likec4.png?size=40" width="18" height="18"> | likec4/likec4 | [fix(language-server): indent tab-indented comments like the code around them](https://github.com/likec4/likec4/pull/3719) | Dec 17 |
+| <img src="https://github.com/BabylonJS.png?size=40" width="18" height="18"> | BabylonJS/Babylon.js | [Fix Path2.isPointInside counting a vertex on the ray twice](https://github.com/BabylonJS/Babylon.js/pull/19353) | Dec 17 |
+| <img src="https://github.com/jsxgraph.png?size=40" width="18" height="18"> | jsxgraph/jsxgraph | [Round snapped slider values to the decimals of snapWidth and min](https://github.com/jsxgraph/jsxgraph/pull/875) | Dec 17 |
+| <img src="https://github.com/jsxgraph.png?size=40" width="18" height="18"> | jsxgraph/jsxgraph | [Return '0' from JXG.trimNumber for an all-zero number](https://github.com/jsxgraph/jsxgraph/pull/874) | Dec 17 |
+| <img src="https://github.com/melonjs.png?size=40" width="18" height="18"> | melonjs/melonJS | [Color: wrap a hue of any number of turns in setHSL and setHSV](https://github.com/melonjs/melonJS/pull/1958) | Dec 17 |
 
 **Open pull requests**
 
