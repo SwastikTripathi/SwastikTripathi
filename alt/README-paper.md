@@ -11,13 +11,13 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
+| <img src="https://github.com/melonjs.png?size=40" width="18" height="18"> | melonjs/melonJS | [Math: lerpArray extrapolates below the first element and clamps past 2^31 instead of returning NaN](https://github.com/melonjs/melonJS/pull/1964) | Dec 18 |
 | <img src="https://github.com/TriliumNext.png?size=40" width="18" height="18"> | TriliumNext/Trilium | [fix(markdown): keep dollar signs in text from turning into math on a round trip](https://github.com/TriliumNext/Trilium/pull/13146) | Dec 17 |
 | <img src="https://github.com/plantuml.png?size=40" width="18" height="18"> | plantuml/plantuml | [🐛 timing: draw an analog with an empty range, and refuse a tick interval of 0](https://github.com/plantuml/plantuml/pull/3143) | Dec 17 |
 | <img src="https://github.com/apexcharts.png?size=40" width="18" height="18"> | apexcharts/apexcharts.js | [fix(scales): no extra tick when data sits on a fractional step](https://github.com/apexcharts/apexcharts.js/pull/5475) | Dec 17 |
 | <img src="https://github.com/svgdotjs.png?size=40" width="18" height="18"> | svgdotjs/svg.js | [Return CIE XYZ values from Color.xyz()](https://github.com/svgdotjs/svg.js/pull/1349) | Dec 17 |
 | <img src="https://github.com/apexcharts.png?size=40" width="18" height="18"> | apexcharts/apexcharts.js | [fix(fill): read a percentage rgba() alpha and an rgba() without one](https://github.com/apexcharts/apexcharts.js/pull/5478) | Dec 17 |
 | <img src="https://github.com/plantuml.png?size=40" width="18" height="18"> | plantuml/plantuml | [🐛 chart: refuse a pie or square whose values add up past the largest double](https://github.com/plantuml/plantuml/pull/3142) | Dec 17 |
-| <img src="https://github.com/keplergl.png?size=40" width="18" height="18"> | keplergl/kepler.gl | [fix(utils): round numbers in exponent form in roundToFour](https://github.com/keplergl/kepler.gl/pull/4809) | Dec 17 |
 
 **Open pull requests**
 
@@ -37,4 +37,4 @@
 <sub>Click, write a short note if you like, and press <b>Create</b>. A GitHub Action puts your star in the sky within a minute; notes appear once I've read them.</sub></p>
 
 
-<p align="center"><sub>Rebuilt every six hours from the GitHub API by <a href="../build/build.py">build/build.py</a> · last rebuilt Dec 17, 2026 · also in the <a href="../alt/README-classy.md">classy</a> and <a href="../alt/README-retro.md">retro</a> and <a href="../README.md">github</a> editions</sub></p>
+<p align="center"><sub>Rebuilt every six hours from the GitHub API by <a href="../build/build.py">build/build.py</a> · last rebuilt Dec 18, 2026 · also in the <a href="../alt/README-classy.md">classy</a> and <a href="../alt/README-retro.md">retro</a> and <a href="../README.md">github</a> editions</sub></p>
