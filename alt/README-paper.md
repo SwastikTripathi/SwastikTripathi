@@ -11,13 +11,13 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
+| <img src="https://github.com/plantuml.png?size=40" width="18" height="18"> | plantuml/plantuml | [🐛 gantt: number a week that starts in late December as week 1 of the next year](https://github.com/plantuml/plantuml/pull/3156) | Dec 20 |
+| <img src="https://github.com/jsxgraph.png?size=40" width="18" height="18"> | jsxgraph/jsxgraph | [Make JXG.Math.log exact for powers of the base](https://github.com/jsxgraph/jsxgraph/pull/879) | Dec 20 |
+| <img src="https://github.com/jsxgraph.png?size=40" width="18" height="18"> | jsxgraph/jsxgraph | [Keep JXG.Math.lcm exact and non-negative](https://github.com/jsxgraph/jsxgraph/pull/878) | Dec 20 |
 | <img src="https://github.com/Stellarium.png?size=40" width="18" height="18"> | Stellarium/stellarium | [Round radToHmsStrAdapt and radToDmsStrAdapt at the shown precision before splitting](https://github.com/Stellarium/stellarium/pull/5275) | Dec 20 |
 | <img src="https://github.com/keplergl.png?size=40" width="18" height="18"> | keplergl/kepler.gl | [fix(utils): stop preciseRound from rounding 1.24 up to 1.3](https://github.com/keplergl/kepler.gl/pull/4890) | Dec 19 |
 | <img src="https://github.com/keplergl.png?size=40" width="18" height="18"> | keplergl/kepler.gl | [fix(utils): parse SI-prefixed numbers without float noise in reverseFormatNumber](https://github.com/keplergl/kepler.gl/pull/4891) | Dec 19 |
 | <img src="https://github.com/BabylonJS.png?size=40" width="18" height="18"> | BabylonJS/Babylon.js | [GUI: read percentages back without float error ("7%" gave "7.000000000000001%")](https://github.com/BabylonJS/Babylon.js/pull/19427) | Dec 19 |
-| <img src="https://github.com/konvajs.png?size=40" width="18" height="18"> | konvajs/konva | [fix: back easings finish and reset at the exact values](https://github.com/konvajs/konva/pull/2096) | Dec 19 |
-| <img src="https://github.com/BabylonJS.png?size=40" width="18" height="18"> | BabylonJS/Babylon.js | [GUI Grid: make rounded row and column sizes add up to the grid](https://github.com/BabylonJS/Babylon.js/pull/19428) | Dec 19 |
-| <img src="https://github.com/BabylonJS.png?size=40" width="18" height="18"> | BabylonJS/Babylon.js | [GUI: round the 0-255 fields of the color picker dialog like the hex field](https://github.com/BabylonJS/Babylon.js/pull/19441) | Dec 19 |
 
 **Open pull requests**
 
