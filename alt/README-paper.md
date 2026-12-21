@@ -11,13 +11,13 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
+| <img src="https://github.com/keplergl.png?size=40" width="18" height="18"> | keplergl/kepler.gl | [fix(charts): pick the compact unit after rounding in formatNumber](https://github.com/keplergl/kepler.gl/pull/4909) | Dec 21 |
 | <img src="https://github.com/plantuml.png?size=40" width="18" height="18"> | plantuml/plantuml | [🐛 gantt: number a week that starts in late December as week 1 of the next year](https://github.com/plantuml/plantuml/pull/3156) | Dec 20 |
 | <img src="https://github.com/jsxgraph.png?size=40" width="18" height="18"> | jsxgraph/jsxgraph | [Make JXG.Math.log exact for powers of the base](https://github.com/jsxgraph/jsxgraph/pull/879) | Dec 20 |
 | <img src="https://github.com/jsxgraph.png?size=40" width="18" height="18"> | jsxgraph/jsxgraph | [Keep JXG.Math.lcm exact and non-negative](https://github.com/jsxgraph/jsxgraph/pull/878) | Dec 20 |
 | <img src="https://github.com/Stellarium.png?size=40" width="18" height="18"> | Stellarium/stellarium | [Round radToHmsStrAdapt and radToDmsStrAdapt at the shown precision before splitting](https://github.com/Stellarium/stellarium/pull/5275) | Dec 20 |
 | <img src="https://github.com/keplergl.png?size=40" width="18" height="18"> | keplergl/kepler.gl | [fix(utils): stop preciseRound from rounding 1.24 up to 1.3](https://github.com/keplergl/kepler.gl/pull/4890) | Dec 19 |
 | <img src="https://github.com/keplergl.png?size=40" width="18" height="18"> | keplergl/kepler.gl | [fix(utils): parse SI-prefixed numbers without float noise in reverseFormatNumber](https://github.com/keplergl/kepler.gl/pull/4891) | Dec 19 |
-| <img src="https://github.com/BabylonJS.png?size=40" width="18" height="18"> | BabylonJS/Babylon.js | [GUI: read percentages back without float error ("7%" gave "7.000000000000001%")](https://github.com/BabylonJS/Babylon.js/pull/19427) | Dec 19 |
 
 **Open pull requests**
 
@@ -25,11 +25,11 @@
 |:-:|---|---|---|---|
 | <img src="https://github.com/excalidraw.png?size=40" width="18" height="18"> | excalidraw/excalidraw | [fix(editor): don't snap dragged frames to their children's old positions](https://github.com/excalidraw/excalidraw/pull/12166) | Sep 25 | Open |
 | <img src="https://github.com/ant-design.png?size=40" width="18" height="18"> | ant-design/ant-design | [fix(Progress): count active steps without float error from percent / 100](https://github.com/ant-design/ant-design/pull/60219) | Dec 19 | Reviewing |
+| <img src="https://github.com/Stirling-Tools.png?size=40" width="18" height="18"> | Stirling-Tools/Stirling-PDF | [Fix formatFileSize showing 1024 KB and 1 undefined at unit edges](https://github.com/Stirling-Tools/Stirling-PDF/pull/9404) | Dec 21 | Reviewing |
 | <img src="https://github.com/mermaid-js.png?size=40" width="18" height="18"> | mermaid-js/mermaid | [fix(venn): allow identifiers starting with keyword prefixes followed by a hyphen](https://github.com/mermaid-js/mermaid/pull/8561) | Oct 26 | Open |
 | <img src="https://github.com/mermaid-js.png?size=40" width="18" height="18"> | mermaid-js/mermaid | [fix(venn): reject bare `title` with only a newline after it](https://github.com/mermaid-js/mermaid/pull/8562) | Oct 26 | Open |
 | <img src="https://github.com/chartjs.png?size=40" width="18" height="18"> | chartjs/Chart.js | [fix: do not add a decimal to tick labels for floating point error in the step](https://github.com/chartjs/Chart.js/pull/12543) | Nov 27 | Reviewing |
-| <img src="https://github.com/usememos.png?size=40" width="18" height="18"> | usememos/memos | [fix(web): show 1.0 MB instead of 1024.0 KB at file size unit boundaries](https://github.com/usememos/memos/pull/6560) | Nov 14 | Reviewing |
-| <img src="https://github.com/ionic-team.png?size=40" width="18" height="18"> | ionic-team/ionic-framework | [fix(range): render the tick at max when the step has decimals](https://github.com/ionic-team/ionic-framework/pull/31947) | Dec 13 | Reviewing |
+| <img src="https://github.com/nocodb.png?size=40" width="18" height="18"> | nocodb/nocodb | [fix: pick the file size unit after rounding](https://github.com/nocodb/nocodb/pull/15333) | Dec 21 | Reviewing |
 
 </details>
 
@@ -37,4 +37,4 @@
 <sub>Click, write a short note if you like, and press <b>Create</b>. A GitHub Action puts your star in the sky within a minute; notes appear once I've read them.</sub></p>
 
 
-<p align="center"><sub>Rebuilt every six hours from the GitHub API by <a href="../build/build.py">build/build.py</a> · last rebuilt Dec 20, 2026 · also in the <a href="../alt/README-classy.md">classy</a> and <a href="../alt/README-retro.md">retro</a> and <a href="../README.md">github</a> editions</sub></p>
+<p align="center"><sub>Rebuilt every six hours from the GitHub API by <a href="../build/build.py">build/build.py</a> · last rebuilt Dec 21, 2026 · also in the <a href="../alt/README-classy.md">classy</a> and <a href="../alt/README-retro.md">retro</a> and <a href="../README.md">github</a> editions</sub></p>
