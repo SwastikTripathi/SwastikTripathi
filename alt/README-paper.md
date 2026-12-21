@@ -11,13 +11,13 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
+| <img src="https://github.com/antvis.png?size=40" width="18" height="18"> | antvis/G2 | [fix(coordinate): keep a full turn when endAngle is startAngle + 2 * PI](https://github.com/antvis/G2/pull/8621) | Dec 21 |
+| <img src="https://github.com/openscad.png?size=40" width="18" height="18"> | openscad/openscad | [Give exact results from log() for exact powers of 10 and 2](https://github.com/openscad/openscad/pull/7440) | Dec 21 |
+| <img src="https://github.com/radix-ng.png?size=40" width="18" height="18"> | radix-ng/primitives | [fix(core): number the days of late December in the week of January 1 as week 1 in getWeekNumber](https://github.com/radix-ng/primitives/pull/473) | Dec 21 |
 | <img src="https://github.com/keplergl.png?size=40" width="18" height="18"> | keplergl/kepler.gl | [fix(charts): pick the compact unit after rounding in formatNumber](https://github.com/keplergl/kepler.gl/pull/4909) | Dec 21 |
 | <img src="https://github.com/plantuml.png?size=40" width="18" height="18"> | plantuml/plantuml | [🐛 gantt: number a week that starts in late December as week 1 of the next year](https://github.com/plantuml/plantuml/pull/3156) | Dec 20 |
 | <img src="https://github.com/jsxgraph.png?size=40" width="18" height="18"> | jsxgraph/jsxgraph | [Make JXG.Math.log exact for powers of the base](https://github.com/jsxgraph/jsxgraph/pull/879) | Dec 20 |
 | <img src="https://github.com/jsxgraph.png?size=40" width="18" height="18"> | jsxgraph/jsxgraph | [Keep JXG.Math.lcm exact and non-negative](https://github.com/jsxgraph/jsxgraph/pull/878) | Dec 20 |
-| <img src="https://github.com/Stellarium.png?size=40" width="18" height="18"> | Stellarium/stellarium | [Round radToHmsStrAdapt and radToDmsStrAdapt at the shown precision before splitting](https://github.com/Stellarium/stellarium/pull/5275) | Dec 20 |
-| <img src="https://github.com/keplergl.png?size=40" width="18" height="18"> | keplergl/kepler.gl | [fix(utils): stop preciseRound from rounding 1.24 up to 1.3](https://github.com/keplergl/kepler.gl/pull/4890) | Dec 19 |
-| <img src="https://github.com/keplergl.png?size=40" width="18" height="18"> | keplergl/kepler.gl | [fix(utils): parse SI-prefixed numbers without float noise in reverseFormatNumber](https://github.com/keplergl/kepler.gl/pull/4891) | Dec 19 |
 
 **Open pull requests**
 
