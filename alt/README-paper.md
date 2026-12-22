@@ -11,13 +11,13 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
+| <img src="https://github.com/vega.png?size=40" width="18" height="18"> | vega/vega | [fix(vega-scenegraph): reflect the control point of S and T only after a curve of the same kind](https://github.com/vega/vega/pull/4401) | Dec 22 |
+| <img src="https://github.com/jonobr1.png?size=40" width="18" height="18"> | jonobr1/two.js | [Close ArcSegment full turns from any start angle](https://github.com/jonobr1/two.js/pull/930) | Dec 22 |
+| <img src="https://github.com/t8y2.png?size=40" width="18" height="18"> | t8y2/dbx | [fix(meilisearch): carry rounded task durations into the next unit](https://github.com/t8y2/dbx/pull/17602) | Dec 22 |
+| <img src="https://github.com/kobaltedev.png?size=40" width="18" height="18"> | kobaltedev/kobalte | [fix(file-field): move ItemSize to the next unit when rounding reaches 1024](https://github.com/kobaltedev/kobalte/pull/938) | Dec 22 |
 | <img src="https://github.com/keplergl.png?size=40" width="18" height="18"> | keplergl/kepler.gl | [fix(components): show whole bytes and pick the unit after rounding in file size labels](https://github.com/keplergl/kepler.gl/pull/4920) | Dec 22 |
 | <img src="https://github.com/frappe.png?size=40" width="18" height="18"> | frappe/charts | [fix(intervals): no extra y interval when data sits on a decimal step](https://github.com/frappe/charts/pull/492) | Dec 22 |
 | <img src="https://github.com/DouyinFE.png?size=40" width="18" height="18"> | DouyinFE/semi-design | [fix(slider): count steps from min and keep the decimals of min](https://github.com/DouyinFE/semi-design/pull/4124) | Dec 22 |
-| <img src="https://github.com/cheeaun.png?size=40" width="18" height="18"> | cheeaun/phanpy | [Fix media durations showing 0:60 or 1:60 for fractional seconds](https://github.com/cheeaun/phanpy/pull/1650) | Dec 22 |
-| <img src="https://github.com/raycast.png?size=40" width="18" height="18"> | raycast/extensions | [[UTC Workbench] Round durations before splitting into units](https://github.com/raycast/extensions/pull/35706) | Dec 22 |
-| <img src="https://github.com/stark81.png?size=40" width="18" height="18"> | stark81/VutronMusic | [fix(PlayerBar): round the hover time before splitting it into minutes and seconds](https://github.com/stark81/VutronMusic/pull/441) | Dec 22 |
-| <img src="https://github.com/BabylonJS.png?size=40" width="18" height="18"> | BabylonJS/Babylon.js | [Scalar.HCF: stop overflowing the stack when one number is 0](https://github.com/BabylonJS/Babylon.js/pull/19446) | Dec 21 |
 
 **Open pull requests**
 
