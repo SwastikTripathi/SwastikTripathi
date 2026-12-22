@@ -11,13 +11,13 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
+| <img src="https://github.com/keplergl.png?size=40" width="18" height="18"> | keplergl/kepler.gl | [fix(components): show whole bytes and pick the unit after rounding in file size labels](https://github.com/keplergl/kepler.gl/pull/4920) | Dec 22 |
+| <img src="https://github.com/frappe.png?size=40" width="18" height="18"> | frappe/charts | [fix(intervals): no extra y interval when data sits on a decimal step](https://github.com/frappe/charts/pull/492) | Dec 22 |
+| <img src="https://github.com/DouyinFE.png?size=40" width="18" height="18"> | DouyinFE/semi-design | [fix(slider): count steps from min and keep the decimals of min](https://github.com/DouyinFE/semi-design/pull/4124) | Dec 22 |
+| <img src="https://github.com/cheeaun.png?size=40" width="18" height="18"> | cheeaun/phanpy | [Fix media durations showing 0:60 or 1:60 for fractional seconds](https://github.com/cheeaun/phanpy/pull/1650) | Dec 22 |
+| <img src="https://github.com/raycast.png?size=40" width="18" height="18"> | raycast/extensions | [[UTC Workbench] Round durations before splitting into units](https://github.com/raycast/extensions/pull/35706) | Dec 22 |
+| <img src="https://github.com/stark81.png?size=40" width="18" height="18"> | stark81/VutronMusic | [fix(PlayerBar): round the hover time before splitting it into minutes and seconds](https://github.com/stark81/VutronMusic/pull/441) | Dec 22 |
 | <img src="https://github.com/BabylonJS.png?size=40" width="18" height="18"> | BabylonJS/Babylon.js | [Scalar.HCF: stop overflowing the stack when one number is 0](https://github.com/BabylonJS/Babylon.js/pull/19446) | Dec 21 |
-| <img src="https://github.com/antvis.png?size=40" width="18" height="18"> | antvis/G2 | [fix(coordinate): keep a full turn when endAngle is startAngle + 2 * PI](https://github.com/antvis/G2/pull/8621) | Dec 21 |
-| <img src="https://github.com/openscad.png?size=40" width="18" height="18"> | openscad/openscad | [Give exact results from log() for exact powers of 10 and 2](https://github.com/openscad/openscad/pull/7440) | Dec 21 |
-| <img src="https://github.com/radix-ng.png?size=40" width="18" height="18"> | radix-ng/primitives | [fix(core): number the days of late December in the week of January 1 as week 1 in getWeekNumber](https://github.com/radix-ng/primitives/pull/473) | Dec 21 |
-| <img src="https://github.com/keplergl.png?size=40" width="18" height="18"> | keplergl/kepler.gl | [fix(charts): pick the compact unit after rounding in formatNumber](https://github.com/keplergl/kepler.gl/pull/4909) | Dec 21 |
-| <img src="https://github.com/plantuml.png?size=40" width="18" height="18"> | plantuml/plantuml | [🐛 gantt: number a week that starts in late December as week 1 of the next year](https://github.com/plantuml/plantuml/pull/3156) | Dec 20 |
-| <img src="https://github.com/jsxgraph.png?size=40" width="18" height="18"> | jsxgraph/jsxgraph | [Make JXG.Math.log exact for powers of the base](https://github.com/jsxgraph/jsxgraph/pull/879) | Dec 20 |
 
 **Open pull requests**
 
