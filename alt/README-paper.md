@@ -11,25 +11,25 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
+| <img src="https://github.com/koala73.png?size=40" width="18" height="18"> | koala73/worldmonitor | [fix(utils): pick the relative time unit after rounding](https://github.com/koala73/worldmonitor/pull/12870) | Dec 23 |
+| <img src="https://github.com/unjs.png?size=40" width="18" height="18"> | unjs/c12 | [fix(dotenv): interpolate `_FILE` paths and keep file contents literal](https://github.com/unjs/c12/pull/366) | Dec 23 |
+| <img src="https://github.com/chartjs.png?size=40" width="18" height="18"> | chartjs/Chart.js | [fix: do not add a decimal to tick labels for floating point error in the step](https://github.com/chartjs/Chart.js/pull/12543) | Dec 23 |
+| <img src="https://github.com/raycast.png?size=40" width="18" height="18"> | raycast/extensions | [[dbtCloud] Round durations before splitting them into minutes](https://github.com/raycast/extensions/pull/35796) | Dec 23 |
+| <img src="https://github.com/ant-design.png?size=40" width="18" height="18"> | ant-design/ant-design | [fix(Progress): count active steps without float error from percent / 100](https://github.com/ant-design/ant-design/pull/60219) | Dec 23 |
+| <img src="https://github.com/tonaljs.png?size=40" width="18" height="18"> | tonaljs/tonal | [fix(rhythm-pattern): place euclid beats with exact integer math](https://github.com/tonaljs/tonal/pull/686) | Dec 23 |
 | <img src="https://github.com/Stellarium.png?size=40" width="18" height="18"> | Stellarium/stellarium | [RemoteControl: pick the byte unit after rounding in the API explorer](https://github.com/Stellarium/stellarium/pull/5295) | Dec 23 |
-| <img src="https://github.com/amanusk.png?size=40" width="18" height="18"> | amanusk/s-tui | [fix: handle SystemError from psutil.cpu_freq() on Apple M5](https://github.com/amanusk/s-tui/pull/311) | Dec 23 |
-| <img src="https://github.com/Yeachan-Heo.png?size=40" width="18" height="18"> | Yeachan-Heo/oh-my-codex | [fix(hud): carry rounded session minutes into the hour](https://github.com/Yeachan-Heo/oh-my-codex/pull/4819) | Dec 23 |
-| <img src="https://github.com/vega.png?size=40" width="18" height="18"> | vega/vega | [fix(vega-scenegraph): reflect the control point of S and T only after a curve of the same kind](https://github.com/vega/vega/pull/4401) | Dec 22 |
-| <img src="https://github.com/jonobr1.png?size=40" width="18" height="18"> | jonobr1/two.js | [Close ArcSegment full turns from any start angle](https://github.com/jonobr1/two.js/pull/930) | Dec 22 |
-| <img src="https://github.com/t8y2.png?size=40" width="18" height="18"> | t8y2/dbx | [fix(meilisearch): carry rounded task durations into the next unit](https://github.com/t8y2/dbx/pull/17602) | Dec 22 |
-| <img src="https://github.com/kobaltedev.png?size=40" width="18" height="18"> | kobaltedev/kobalte | [fix(file-field): move ItemSize to the next unit when rounding reaches 1024](https://github.com/kobaltedev/kobalte/pull/938) | Dec 22 |
 
 **Open pull requests**
 
 | | Project | Pull request | Opened | Review |
 |:-:|---|---|---|---|
 | <img src="https://github.com/excalidraw.png?size=40" width="18" height="18"> | excalidraw/excalidraw | [fix(editor): don't snap dragged frames to their children's old positions](https://github.com/excalidraw/excalidraw/pull/12166) | Sep 25 | Open |
-| <img src="https://github.com/ant-design.png?size=40" width="18" height="18"> | ant-design/ant-design | [fix(Progress): count active steps without float error from percent / 100](https://github.com/ant-design/ant-design/pull/60219) | Dec 19 | Reviewing |
-| <img src="https://github.com/Stirling-Tools.png?size=40" width="18" height="18"> | Stirling-Tools/Stirling-PDF | [Fix formatFileSize showing 1024 KB and 1 undefined at unit edges](https://github.com/Stirling-Tools/Stirling-PDF/pull/9404) | Dec 21 | Reviewing |
-| <img src="https://github.com/koala73.png?size=40" width="18" height="18"> | koala73/worldmonitor | [fix(utils): pick the relative time unit after rounding](https://github.com/koala73/worldmonitor/pull/12870) | Dec 23 | Open |
+| <img src="https://github.com/Stirling-Tools.png?size=40" width="18" height="18"> | Stirling-Tools/Stirling-PDF | [Fix formatFileSize showing 1024 KB and 1 undefined at unit edges](https://github.com/Stirling-Tools/Stirling-PDF/pull/9404) | Dec 21 | Open |
 | <img src="https://github.com/mermaid-js.png?size=40" width="18" height="18"> | mermaid-js/mermaid | [fix(venn): allow identifiers starting with keyword prefixes followed by a hyphen](https://github.com/mermaid-js/mermaid/pull/8561) | Oct 26 | Open |
 | <img src="https://github.com/mermaid-js.png?size=40" width="18" height="18"> | mermaid-js/mermaid | [fix(venn): reject bare `title` with only a newline after it](https://github.com/mermaid-js/mermaid/pull/8562) | Oct 26 | Open |
-| <img src="https://github.com/chartjs.png?size=40" width="18" height="18"> | chartjs/Chart.js | [fix: do not add a decimal to tick labels for floating point error in the step](https://github.com/chartjs/Chart.js/pull/12543) | Nov 27 | Reviewing |
+| <img src="https://github.com/nocodb.png?size=40" width="18" height="18"> | nocodb/nocodb | [fix: pick the file size unit after rounding](https://github.com/nocodb/nocodb/pull/15333) | Dec 21 | Open |
+| <img src="https://github.com/usememos.png?size=40" width="18" height="18"> | usememos/memos | [fix(web): show 1.0 MB instead of 1024.0 KB at file size unit boundaries](https://github.com/usememos/memos/pull/6560) | Nov 14 | Open |
+| <img src="https://github.com/ionic-team.png?size=40" width="18" height="18"> | ionic-team/ionic-framework | [fix(range): render the tick at max when the step has decimals](https://github.com/ionic-team/ionic-framework/pull/31947) | Dec 13 | Open |
 
 </details>
 
