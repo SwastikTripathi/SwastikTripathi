@@ -11,13 +11,13 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
+| <img src="https://github.com/raycast.png?size=40" width="18" height="18"> | raycast/extensions | [[VoiceInk] Show 1m 0s instead of 60.0s and 2m 0s instead of 1m 60s](https://github.com/raycast/extensions/pull/35836) | Dec 24 |
+| <img src="https://github.com/raycast.png?size=40" width="18" height="18"> | raycast/extensions | [[Synology Download Station] Show 1 MB instead of 1024 KB near unit boundaries](https://github.com/raycast/extensions/pull/35858) | Dec 24 |
+| <img src="https://github.com/katspaugh.png?size=40" width="18" height="18"> | katspaugh/wavesurfer.js | [fix(examples): carry rounded seconds into the minute in the SoundCloud player](https://github.com/katspaugh/wavesurfer.js/pull/4494) | Dec 24 |
+| <img src="https://github.com/raycast.png?size=40" width="18" height="18"> | raycast/extensions | [[TypeWhisper] Show 1m 0s instead of 60.0s and 2m 0s instead of 1m 60s](https://github.com/raycast/extensions/pull/35855) | Dec 24 |
+| <img src="https://github.com/TriliumNext.png?size=40" width="18" height="18"> | TriliumNext/Trilium | [fix(server): pick the byte size unit after rounding](https://github.com/TriliumNext/Trilium/pull/13351) | Dec 24 |
 | <img src="https://github.com/usememos.png?size=40" width="18" height="18"> | usememos/memos | [fix(web): show 1.0 MB instead of 1024.0 KB at file size unit boundaries](https://github.com/usememos/memos/pull/6560) | Dec 24 |
 | <img src="https://github.com/melonjs.png?size=40" width="18" height="18"> | melonjs/melonJS | [Examples: racing clock shows 1:00.0 instead of 0:60.0](https://github.com/melonjs/melonJS/pull/1984) | Dec 24 |
-| <img src="https://github.com/dicebear.png?size=40" width="18" height="18"> | dicebear/dicebear | [fix(docs): pick the unit after rounding in the stats and size formatters](https://github.com/dicebear/dicebear/pull/619) | Dec 23 |
-| <img src="https://github.com/electerm.png?size=40" width="18" height="18"> | electerm/electerm | [Show AI token counts that round up to the next unit in that unit](https://github.com/electerm/electerm/pull/5106) | Dec 23 |
-| <img src="https://github.com/openfilm.png?size=40" width="18" height="18"> | openfilm/openfilm | [Canvas: trim and clip clocks show 1:00.0 instead of 0:60.0](https://github.com/openfilm/openfilm/pull/820) | Dec 23 |
-| <img src="https://github.com/unovue.png?size=40" width="18" height="18"> | unovue/reka-ui | [fix(Color): keep the hue of a black or gray HSB color in the hue channel](https://github.com/unovue/reka-ui/pull/3642) | Dec 23 |
-| <img src="https://github.com/koala73.png?size=40" width="18" height="18"> | koala73/worldmonitor | [fix(utils): pick the relative time unit after rounding](https://github.com/koala73/worldmonitor/pull/12870) | Dec 23 |
 
 **Open pull requests**
 
