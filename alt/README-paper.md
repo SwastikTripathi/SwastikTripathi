@@ -11,13 +11,13 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
+| <img src="https://github.com/usememos.png?size=40" width="18" height="18"> | usememos/memos | [fix(web): show 1.0 MB instead of 1024.0 KB at file size unit boundaries](https://github.com/usememos/memos/pull/6560) | Dec 24 |
+| <img src="https://github.com/melonjs.png?size=40" width="18" height="18"> | melonjs/melonJS | [Examples: racing clock shows 1:00.0 instead of 0:60.0](https://github.com/melonjs/melonJS/pull/1984) | Dec 24 |
+| <img src="https://github.com/dicebear.png?size=40" width="18" height="18"> | dicebear/dicebear | [fix(docs): pick the unit after rounding in the stats and size formatters](https://github.com/dicebear/dicebear/pull/619) | Dec 23 |
 | <img src="https://github.com/electerm.png?size=40" width="18" height="18"> | electerm/electerm | [Show AI token counts that round up to the next unit in that unit](https://github.com/electerm/electerm/pull/5106) | Dec 23 |
 | <img src="https://github.com/openfilm.png?size=40" width="18" height="18"> | openfilm/openfilm | [Canvas: trim and clip clocks show 1:00.0 instead of 0:60.0](https://github.com/openfilm/openfilm/pull/820) | Dec 23 |
 | <img src="https://github.com/unovue.png?size=40" width="18" height="18"> | unovue/reka-ui | [fix(Color): keep the hue of a black or gray HSB color in the hue channel](https://github.com/unovue/reka-ui/pull/3642) | Dec 23 |
 | <img src="https://github.com/koala73.png?size=40" width="18" height="18"> | koala73/worldmonitor | [fix(utils): pick the relative time unit after rounding](https://github.com/koala73/worldmonitor/pull/12870) | Dec 23 |
-| <img src="https://github.com/unjs.png?size=40" width="18" height="18"> | unjs/c12 | [fix(dotenv): interpolate `_FILE` paths and keep file contents literal](https://github.com/unjs/c12/pull/366) | Dec 23 |
-| <img src="https://github.com/chartjs.png?size=40" width="18" height="18"> | chartjs/Chart.js | [fix: do not add a decimal to tick labels for floating point error in the step](https://github.com/chartjs/Chart.js/pull/12543) | Dec 23 |
-| <img src="https://github.com/raycast.png?size=40" width="18" height="18"> | raycast/extensions | [[dbtCloud] Round durations before splitting them into minutes](https://github.com/raycast/extensions/pull/35796) | Dec 23 |
 
 **Open pull requests**
 
@@ -37,4 +37,4 @@
 <sub>Click, write a short note if you like, and press <b>Create</b>. A GitHub Action puts your star in the sky within a minute; notes appear once I've read them.</sub></p>
 
 
-<p align="center"><sub>Rebuilt every six hours from the GitHub API by <a href="../build/build.py">build/build.py</a> · last rebuilt Dec 23, 2026 · also in the <a href="../alt/README-classy.md">classy</a> and <a href="../alt/README-retro.md">retro</a> and <a href="../README.md">github</a> editions</sub></p>
+<p align="center"><sub>Rebuilt every six hours from the GitHub API by <a href="../build/build.py">build/build.py</a> · last rebuilt Dec 24, 2026 · also in the <a href="../alt/README-classy.md">classy</a> and <a href="../alt/README-retro.md">retro</a> and <a href="../README.md">github</a> editions</sub></p>
