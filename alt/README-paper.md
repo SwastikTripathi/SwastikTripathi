@@ -11,13 +11,13 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
-| <img src="https://github.com/t8y2.png?size=40" width="18" height="18"> | t8y2/dbx | [fix(desktop): carry rounded seconds into the minute in import and SQL file elapsed times](https://github.com/t8y2/dbx/pull/17777) | Dec 25 |
-| <img src="https://github.com/t8y2.png?size=40" width="18" height="18"> | t8y2/dbx | [fix(desktop): pick the plan row unit after rounding so 999,950 rows reads 1M](https://github.com/t8y2/dbx/pull/17778) | Dec 25 |
-| <img src="https://github.com/t8y2.png?size=40" width="18" height="18"> | t8y2/dbx | [fix(desktop): pick byte size units after rounding](https://github.com/t8y2/dbx/pull/17779) | Dec 25 |
-| <img src="https://github.com/melonjs.png?size=40" width="18" height="18"> | melonjs/melonJS | [fix(Color): parse CSS Color 4 rgb() and hsl() strings](https://github.com/melonjs/melonJS/pull/1998) | Dec 25 |
-| <img src="https://github.com/melonjs.png?size=40" width="18" height="18"> | melonjs/melonJS | [Color: round channels to the nearest byte instead of truncating](https://github.com/melonjs/melonJS/pull/1996) | Dec 25 |
-| <img src="https://github.com/raycast.png?size=40" width="18" height="18"> | raycast/extensions | [[VoiceInk] Show 1m 0s instead of 60.0s and 2m 0s instead of 1m 60s](https://github.com/raycast/extensions/pull/35836) | Dec 24 |
-| <img src="https://github.com/raycast.png?size=40" width="18" height="18"> | raycast/extensions | [[Synology Download Station] Show 1 MB instead of 1024 KB near unit boundaries](https://github.com/raycast/extensions/pull/35858) | Dec 24 |
+| <img src="https://github.com/apexcharts.png?size=40" width="18" height="18"> | apexcharts/apexcharts.js | [fix(unit): give k and M scatter ticks enough decimals to tell them apart](https://github.com/apexcharts/apexcharts.js/pull/5491) | Dec 25 |
+| <img src="https://github.com/keplergl.png?size=40" width="18" height="18"> | keplergl/kepler.gl | [fix(layers): show 1m instead of 1000k for point counts just under a million](https://github.com/keplergl/kepler.gl/pull/4996) | Dec 25 |
+| <img src="https://github.com/openfilm.png?size=40" width="18" height="18"> | openfilm/openfilm | [Studio: relative times move to the next unit when they round up to it](https://github.com/openfilm/openfilm/pull/849) | Dec 25 |
+| <img src="https://github.com/openfilm.png?size=40" width="18" height="18"> | openfilm/openfilm | [Cut: keep a percentage alpha when a template color takes a scheme](https://github.com/openfilm/openfilm/pull/847) | Dec 25 |
+| <img src="https://github.com/jestjs.png?size=40" width="18" height="18"> | jestjs/jest | [fix(expect): include iterableEquality in ArrayContaining, ArrayOf, ObjectContaining](https://github.com/jestjs/jest/pull/16512) | Dec 25 |
+| <img src="https://github.com/electerm.png?size=40" width="18" height="18"> | electerm/electerm | [Move byte sizes and transfer speeds up a unit when rounding reaches it](https://github.com/electerm/electerm/pull/5132) | Dec 25 |
+| <img src="https://github.com/OpenWhispr.png?size=40" width="18" height="18"> | OpenWhispr/openwhispr | [fix(downloads): show 2m 0s instead of 1m 60s in the download ETA](https://github.com/OpenWhispr/openwhispr/pull/3995) | Dec 25 |
 
 **Open pull requests**
 
@@ -25,11 +25,11 @@
 |:-:|---|---|---|---|
 | <img src="https://github.com/openclaw.png?size=40" width="18" height="18"> | openclaw/openclaw | [fix: show exported session token totals near a million as 1.0M](https://github.com/openclaw/openclaw/pull/231591) | Dec 23 | Open |
 | <img src="https://github.com/excalidraw.png?size=40" width="18" height="18"> | excalidraw/excalidraw | [fix(editor): don't snap dragged frames to their children's old positions](https://github.com/excalidraw/excalidraw/pull/12166) | Sep 25 | Open |
-| <img src="https://github.com/Stirling-Tools.png?size=40" width="18" height="18"> | Stirling-Tools/Stirling-PDF | [Fix formatFileSize showing 1024 KB and 1 undefined at unit edges](https://github.com/Stirling-Tools/Stirling-PDF/pull/9404) | Dec 21 | Reviewing |
+| <img src="https://github.com/Stirling-Tools.png?size=40" width="18" height="18"> | Stirling-Tools/Stirling-PDF | [Fix formatFileSize showing 1024 KB and 1 undefined at unit edges](https://github.com/Stirling-Tools/Stirling-PDF/pull/9404) | Dec 21 | Open |
 | <img src="https://github.com/koala73.png?size=40" width="18" height="18"> | koala73/worldmonitor | [fix(panels): pick the hour/day unit after rounding in freshness and persistence labels](https://github.com/koala73/worldmonitor/pull/12876) | Dec 23 | Open |
 | <img src="https://github.com/mermaid-js.png?size=40" width="18" height="18"> | mermaid-js/mermaid | [fix(venn): allow identifiers starting with keyword prefixes followed by a hyphen](https://github.com/mermaid-js/mermaid/pull/8561) | Oct 26 | Open |
 | <img src="https://github.com/mermaid-js.png?size=40" width="18" height="18"> | mermaid-js/mermaid | [fix(venn): reject bare `title` with only a newline after it](https://github.com/mermaid-js/mermaid/pull/8562) | Oct 26 | Open |
-| <img src="https://github.com/nocodb.png?size=40" width="18" height="18"> | nocodb/nocodb | [fix: pick the file size unit after rounding](https://github.com/nocodb/nocodb/pull/15333) | Dec 21 | Reviewing |
+| <img src="https://github.com/nocodb.png?size=40" width="18" height="18"> | nocodb/nocodb | [fix: pick the file size unit after rounding](https://github.com/nocodb/nocodb/pull/15333) | Dec 21 | Open |
 
 </details>
 
