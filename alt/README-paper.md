@@ -11,13 +11,13 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
+| <img src="https://github.com/t8y2.png?size=40" width="18" height="18"> | t8y2/dbx | [fix(desktop): carry rounded seconds into the minute in import and SQL file elapsed times](https://github.com/t8y2/dbx/pull/17777) | Dec 25 |
+| <img src="https://github.com/t8y2.png?size=40" width="18" height="18"> | t8y2/dbx | [fix(desktop): pick the plan row unit after rounding so 999,950 rows reads 1M](https://github.com/t8y2/dbx/pull/17778) | Dec 25 |
+| <img src="https://github.com/t8y2.png?size=40" width="18" height="18"> | t8y2/dbx | [fix(desktop): pick byte size units after rounding](https://github.com/t8y2/dbx/pull/17779) | Dec 25 |
+| <img src="https://github.com/melonjs.png?size=40" width="18" height="18"> | melonjs/melonJS | [fix(Color): parse CSS Color 4 rgb() and hsl() strings](https://github.com/melonjs/melonJS/pull/1998) | Dec 25 |
+| <img src="https://github.com/melonjs.png?size=40" width="18" height="18"> | melonjs/melonJS | [Color: round channels to the nearest byte instead of truncating](https://github.com/melonjs/melonJS/pull/1996) | Dec 25 |
 | <img src="https://github.com/raycast.png?size=40" width="18" height="18"> | raycast/extensions | [[VoiceInk] Show 1m 0s instead of 60.0s and 2m 0s instead of 1m 60s](https://github.com/raycast/extensions/pull/35836) | Dec 24 |
 | <img src="https://github.com/raycast.png?size=40" width="18" height="18"> | raycast/extensions | [[Synology Download Station] Show 1 MB instead of 1024 KB near unit boundaries](https://github.com/raycast/extensions/pull/35858) | Dec 24 |
-| <img src="https://github.com/katspaugh.png?size=40" width="18" height="18"> | katspaugh/wavesurfer.js | [fix(examples): carry rounded seconds into the minute in the SoundCloud player](https://github.com/katspaugh/wavesurfer.js/pull/4494) | Dec 24 |
-| <img src="https://github.com/raycast.png?size=40" width="18" height="18"> | raycast/extensions | [[TypeWhisper] Show 1m 0s instead of 60.0s and 2m 0s instead of 1m 60s](https://github.com/raycast/extensions/pull/35855) | Dec 24 |
-| <img src="https://github.com/TriliumNext.png?size=40" width="18" height="18"> | TriliumNext/Trilium | [fix(server): pick the byte size unit after rounding](https://github.com/TriliumNext/Trilium/pull/13351) | Dec 24 |
-| <img src="https://github.com/usememos.png?size=40" width="18" height="18"> | usememos/memos | [fix(web): show 1.0 MB instead of 1024.0 KB at file size unit boundaries](https://github.com/usememos/memos/pull/6560) | Dec 24 |
-| <img src="https://github.com/melonjs.png?size=40" width="18" height="18"> | melonjs/melonJS | [Examples: racing clock shows 1:00.0 instead of 0:60.0](https://github.com/melonjs/melonJS/pull/1984) | Dec 24 |
 
 **Open pull requests**
 
@@ -37,4 +37,4 @@
 <sub>Click, write a short note if you like, and press <b>Create</b>. A GitHub Action puts your star in the sky within a minute; notes appear once I've read them.</sub></p>
 
 
-<p align="center"><sub>Rebuilt every six hours from the GitHub API by <a href="../build/build.py">build/build.py</a> · last rebuilt Dec 24, 2026 · also in the <a href="../alt/README-classy.md">classy</a> and <a href="../alt/README-retro.md">retro</a> and <a href="../README.md">github</a> editions</sub></p>
+<p align="center"><sub>Rebuilt every six hours from the GitHub API by <a href="../build/build.py">build/build.py</a> · last rebuilt Dec 25, 2026 · also in the <a href="../alt/README-classy.md">classy</a> and <a href="../alt/README-retro.md">retro</a> and <a href="../README.md">github</a> editions</sub></p>
