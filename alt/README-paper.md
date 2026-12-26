@@ -11,13 +11,13 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
+| <img src="https://github.com/BabylonJS.png?size=40" width="18" height="18"> | BabylonJS/Babylon.js | [FBX: fix RangeError on large meshes with indexed tangent layers](https://github.com/BabylonJS/Babylon.js/pull/19484) | Dec 26 |
+| <img src="https://github.com/BabylonJS.png?size=40" width="18" height="18"> | BabylonJS/Babylon.js | [PlaneDragGizmo: only notify onSnapObservable when a move snaps](https://github.com/BabylonJS/Babylon.js/pull/19485) | Dec 26 |
 | <img src="https://github.com/reactive-resume.png?size=40" width="18" height="18"> | reactive-resume/reactive-resume | [fix(web): name the next unit when a relative time rounds up to it](https://github.com/reactive-resume/reactive-resume/pull/4153) | Dec 26 |
 | <img src="https://github.com/lfnovo.png?size=40" width="18" height="18"> | lfnovo/open-notebook | [fix(frontend): show counts that round up to a thousand K in millions](https://github.com/lfnovo/open-notebook/pull/1769) | Dec 26 |
 | <img src="https://github.com/copy.png?size=40" width="18" height="18"> | copy/v86 | [uart: raise a new interrupt edge while receive data is still queued](https://github.com/copy/v86/pull/1703) | Dec 25 |
 | <img src="https://github.com/apexcharts.png?size=40" width="18" height="18"> | apexcharts/apexcharts.js | [fix(unit): give k and M scatter ticks enough decimals to tell them apart](https://github.com/apexcharts/apexcharts.js/pull/5491) | Dec 25 |
 | <img src="https://github.com/keplergl.png?size=40" width="18" height="18"> | keplergl/kepler.gl | [fix(layers): show 1m instead of 1000k for point counts just under a million](https://github.com/keplergl/kepler.gl/pull/4996) | Dec 25 |
-| <img src="https://github.com/openfilm.png?size=40" width="18" height="18"> | openfilm/openfilm | [Studio: relative times move to the next unit when they round up to it](https://github.com/openfilm/openfilm/pull/849) | Dec 25 |
-| <img src="https://github.com/openfilm.png?size=40" width="18" height="18"> | openfilm/openfilm | [Cut: keep a percentage alpha when a template color takes a scheme](https://github.com/openfilm/openfilm/pull/847) | Dec 25 |
 
 **Open pull requests**
 
