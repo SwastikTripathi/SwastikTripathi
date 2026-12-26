@@ -11,13 +11,13 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
+| <img src="https://github.com/reactive-resume.png?size=40" width="18" height="18"> | reactive-resume/reactive-resume | [fix(web): name the next unit when a relative time rounds up to it](https://github.com/reactive-resume/reactive-resume/pull/4153) | Dec 26 |
+| <img src="https://github.com/lfnovo.png?size=40" width="18" height="18"> | lfnovo/open-notebook | [fix(frontend): show counts that round up to a thousand K in millions](https://github.com/lfnovo/open-notebook/pull/1769) | Dec 26 |
+| <img src="https://github.com/copy.png?size=40" width="18" height="18"> | copy/v86 | [uart: raise a new interrupt edge while receive data is still queued](https://github.com/copy/v86/pull/1703) | Dec 25 |
 | <img src="https://github.com/apexcharts.png?size=40" width="18" height="18"> | apexcharts/apexcharts.js | [fix(unit): give k and M scatter ticks enough decimals to tell them apart](https://github.com/apexcharts/apexcharts.js/pull/5491) | Dec 25 |
 | <img src="https://github.com/keplergl.png?size=40" width="18" height="18"> | keplergl/kepler.gl | [fix(layers): show 1m instead of 1000k for point counts just under a million](https://github.com/keplergl/kepler.gl/pull/4996) | Dec 25 |
 | <img src="https://github.com/openfilm.png?size=40" width="18" height="18"> | openfilm/openfilm | [Studio: relative times move to the next unit when they round up to it](https://github.com/openfilm/openfilm/pull/849) | Dec 25 |
 | <img src="https://github.com/openfilm.png?size=40" width="18" height="18"> | openfilm/openfilm | [Cut: keep a percentage alpha when a template color takes a scheme](https://github.com/openfilm/openfilm/pull/847) | Dec 25 |
-| <img src="https://github.com/jestjs.png?size=40" width="18" height="18"> | jestjs/jest | [fix(expect): include iterableEquality in ArrayContaining, ArrayOf, ObjectContaining](https://github.com/jestjs/jest/pull/16512) | Dec 25 |
-| <img src="https://github.com/electerm.png?size=40" width="18" height="18"> | electerm/electerm | [Move byte sizes and transfer speeds up a unit when rounding reaches it](https://github.com/electerm/electerm/pull/5132) | Dec 25 |
-| <img src="https://github.com/OpenWhispr.png?size=40" width="18" height="18"> | OpenWhispr/openwhispr | [fix(downloads): show 2m 0s instead of 1m 60s in the download ETA](https://github.com/OpenWhispr/openwhispr/pull/3995) | Dec 25 |
 
 **Open pull requests**
 
@@ -37,4 +37,4 @@
 <sub>Click, write a short note if you like, and press <b>Create</b>. A GitHub Action puts your star in the sky within a minute; notes appear once I've read them.</sub></p>
 
 
-<p align="center"><sub>Rebuilt every six hours from the GitHub API by <a href="../build/build.py">build/build.py</a> · last rebuilt Dec 25, 2026 · also in the <a href="../alt/README-classy.md">classy</a> and <a href="../alt/README-retro.md">retro</a> and <a href="../README.md">github</a> editions</sub></p>
+<p align="center"><sub>Rebuilt every six hours from the GitHub API by <a href="../build/build.py">build/build.py</a> · last rebuilt Dec 26, 2026 · also in the <a href="../alt/README-classy.md">classy</a> and <a href="../alt/README-retro.md">retro</a> and <a href="../README.md">github</a> editions</sub></p>
