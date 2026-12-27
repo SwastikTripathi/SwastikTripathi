@@ -11,13 +11,13 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
+| <img src="https://github.com/chakra-ui.png?size=40" width="18" height="18"> | chakra-ui/zag | [fix(date-picker): number a week row by the ISO week of most of its days](https://github.com/chakra-ui/zag/pull/3842) | Dec 27 |
 | <img src="https://github.com/BabylonJS.png?size=40" width="18" height="18"> | BabylonJS/Babylon.js | [Node geometry: pick collection geometries uniformly at random](https://github.com/BabylonJS/Babylon.js/pull/19506) | Dec 27 |
 | <img src="https://github.com/BabylonJS.png?size=40" width="18" height="18"> | BabylonJS/Babylon.js | [AxisDragGizmo: keep the snap direction when a drag ends on a step](https://github.com/BabylonJS/Babylon.js/pull/19507) | Dec 27 |
 | <img src="https://github.com/t8y2.png?size=40" width="18" height="18"> | t8y2/dbx | [fix(desktop): tint rgba(), unspaced rgb() and 8-digit hex surfaces under a background image](https://github.com/t8y2/dbx/pull/17885) | Dec 27 |
 | <img src="https://github.com/katspaugh.png?size=40" width="18" height="18"> | katspaugh/wavesurfer.js | [fix(EventEmitter): don't call listeners added during the same emit](https://github.com/katspaugh/wavesurfer.js/pull/4546) | Dec 27 |
 | <img src="https://github.com/melonjs.png?size=40" width="18" height="18"> | melonjs/melonJS | [Examples: pick the other footsteps and laser takes evenly](https://github.com/melonjs/melonJS/pull/2023) | Dec 27 |
 | <img src="https://github.com/keplergl.png?size=40" width="18" height="18"> | keplergl/kepler.gl | [fix(utils): parse the d3-format minus sign in reverseFormatNumber](https://github.com/keplergl/kepler.gl/pull/5033) | Dec 27 |
-| <img src="https://github.com/locustio.png?size=40" width="18" height="18"> | locustio/locust | [Stop the ramp-up when a web UI run time expires](https://github.com/locustio/locust/pull/3599) | Dec 26 |
 
 **Open pull requests**
 
