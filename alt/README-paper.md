@@ -11,13 +11,13 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
+| <img src="https://github.com/BabylonJS.png?size=40" width="18" height="18"> | BabylonJS/Babylon.js | [Node geometry: pick collection geometries uniformly at random](https://github.com/BabylonJS/Babylon.js/pull/19506) | Dec 27 |
+| <img src="https://github.com/BabylonJS.png?size=40" width="18" height="18"> | BabylonJS/Babylon.js | [AxisDragGizmo: keep the snap direction when a drag ends on a step](https://github.com/BabylonJS/Babylon.js/pull/19507) | Dec 27 |
+| <img src="https://github.com/t8y2.png?size=40" width="18" height="18"> | t8y2/dbx | [fix(desktop): tint rgba(), unspaced rgb() and 8-digit hex surfaces under a background image](https://github.com/t8y2/dbx/pull/17885) | Dec 27 |
+| <img src="https://github.com/katspaugh.png?size=40" width="18" height="18"> | katspaugh/wavesurfer.js | [fix(EventEmitter): don't call listeners added during the same emit](https://github.com/katspaugh/wavesurfer.js/pull/4546) | Dec 27 |
+| <img src="https://github.com/melonjs.png?size=40" width="18" height="18"> | melonjs/melonJS | [Examples: pick the other footsteps and laser takes evenly](https://github.com/melonjs/melonJS/pull/2023) | Dec 27 |
+| <img src="https://github.com/keplergl.png?size=40" width="18" height="18"> | keplergl/kepler.gl | [fix(utils): parse the d3-format minus sign in reverseFormatNumber](https://github.com/keplergl/kepler.gl/pull/5033) | Dec 27 |
 | <img src="https://github.com/locustio.png?size=40" width="18" height="18"> | locustio/locust | [Stop the ramp-up when a web UI run time expires](https://github.com/locustio/locust/pull/3599) | Dec 26 |
-| <img src="https://github.com/stark81.png?size=40" width="18" height="18"> | stark81/VutronMusic | [fix(lyrics): show LRC lines that carry several time tags at every tag](https://github.com/stark81/VutronMusic/pull/444) | Dec 26 |
-| <img src="https://github.com/stark81.png?size=40" width="18" height="18"> | stark81/VutronMusic | [fix(settings): pick the cache size unit after rounding](https://github.com/stark81/VutronMusic/pull/442) | Dec 26 |
-| <img src="https://github.com/BabylonJS.png?size=40" width="18" height="18"> | BabylonJS/Babylon.js | [FBX: fix RangeError on large meshes with indexed tangent layers](https://github.com/BabylonJS/Babylon.js/pull/19484) | Dec 26 |
-| <img src="https://github.com/BabylonJS.png?size=40" width="18" height="18"> | BabylonJS/Babylon.js | [PlaneDragGizmo: only notify onSnapObservable when a move snaps](https://github.com/BabylonJS/Babylon.js/pull/19485) | Dec 26 |
-| <img src="https://github.com/reactive-resume.png?size=40" width="18" height="18"> | reactive-resume/reactive-resume | [fix(web): name the next unit when a relative time rounds up to it](https://github.com/reactive-resume/reactive-resume/pull/4153) | Dec 26 |
-| <img src="https://github.com/lfnovo.png?size=40" width="18" height="18"> | lfnovo/open-notebook | [fix(frontend): show counts that round up to a thousand K in millions](https://github.com/lfnovo/open-notebook/pull/1769) | Dec 26 |
 
 **Open pull requests**
 
