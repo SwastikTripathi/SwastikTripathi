@@ -11,13 +11,13 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
+| <img src="https://github.com/framework7io.png?size=40" width="18" height="18"> | framework7io/framework7 | [fix(range): snap values to steps counted from min without float noise](https://github.com/framework7io/framework7/pull/4425) | Dec 29 |
+| <img src="https://github.com/jsxgraph.png?size=40" width="18" height="18"> | jsxgraph/jsxgraph | [Count a histogram value on a bin edge in the bin it starts](https://github.com/jsxgraph/jsxgraph/pull/1004) | Dec 29 |
+| <img src="https://github.com/jsxgraph.png?size=40" width="18" height="18"> | jsxgraph/jsxgraph | [Give every value of JessieCode randint the same chance](https://github.com/jsxgraph/jsxgraph/pull/998) | Dec 29 |
 | <img src="https://github.com/openfilm.png?size=40" width="18" height="18"> | openfilm/openfilm | [Studio: file sizes move to the next unit when they round up to it](https://github.com/openfilm/openfilm/pull/918) | Dec 29 |
 | <img src="https://github.com/zhayujie.png?size=40" width="18" height="18"> | zhayujie/CowAgent | [fix(tools): move size labels to the next unit when rounding reaches 1024](https://github.com/zhayujie/CowAgent/pull/4715) | Dec 29 |
 | <img src="https://github.com/electerm.png?size=40" width="18" height="18"> | electerm/electerm | [Show attachment sizes that round to 1024 KB as 1.0 MB](https://github.com/electerm/electerm/pull/5173) | Dec 29 |
 | <img src="https://github.com/Tonejs.png?size=40" width="18" height="18"> | Tonejs/Tone.js | [fix(Transport): loop at loopEnd when it converts to just over a whole tick](https://github.com/Tonejs/Tone.js/pull/1543) | Dec 29 |
-| <img src="https://github.com/Tonejs.png?size=40" width="18" height="18"> | Tonejs/Tone.js | [fix(transport): don't land a tick early when seconds convert to just under a tick](https://github.com/Tonejs/Tone.js/pull/1542) | Dec 29 |
-| <img src="https://github.com/thi-ng.png?size=40" width="18" height="18"> | thi-ng/umbrella | [fix(strings): switch units() to the next unit when rounding reaches it](https://github.com/thi-ng/umbrella/pull/571) | Dec 28 |
-| <img src="https://github.com/jsxgraph.png?size=40" width="18" height="18"> | jsxgraph/jsxgraph | [Return 1 from randomGeometric(1) and allow empty urns in randomHypergeometric](https://github.com/jsxgraph/jsxgraph/pull/1020) | Dec 28 |
 
 **Open pull requests**
 
