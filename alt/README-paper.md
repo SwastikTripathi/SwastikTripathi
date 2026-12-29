@@ -11,25 +11,25 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
+| <img src="https://github.com/openfilm.png?size=40" width="18" height="18"> | openfilm/openfilm | [Studio: file sizes move to the next unit when they round up to it](https://github.com/openfilm/openfilm/pull/918) | Dec 29 |
+| <img src="https://github.com/zhayujie.png?size=40" width="18" height="18"> | zhayujie/CowAgent | [fix(tools): move size labels to the next unit when rounding reaches 1024](https://github.com/zhayujie/CowAgent/pull/4715) | Dec 29 |
+| <img src="https://github.com/electerm.png?size=40" width="18" height="18"> | electerm/electerm | [Show attachment sizes that round to 1024 KB as 1.0 MB](https://github.com/electerm/electerm/pull/5173) | Dec 29 |
+| <img src="https://github.com/Tonejs.png?size=40" width="18" height="18"> | Tonejs/Tone.js | [fix(Transport): loop at loopEnd when it converts to just over a whole tick](https://github.com/Tonejs/Tone.js/pull/1543) | Dec 29 |
+| <img src="https://github.com/Tonejs.png?size=40" width="18" height="18"> | Tonejs/Tone.js | [fix(transport): don't land a tick early when seconds convert to just under a tick](https://github.com/Tonejs/Tone.js/pull/1542) | Dec 29 |
 | <img src="https://github.com/thi-ng.png?size=40" width="18" height="18"> | thi-ng/umbrella | [fix(strings): switch units() to the next unit when rounding reaches it](https://github.com/thi-ng/umbrella/pull/571) | Dec 28 |
 | <img src="https://github.com/jsxgraph.png?size=40" width="18" height="18"> | jsxgraph/jsxgraph | [Return 1 from randomGeometric(1) and allow empty urns in randomHypergeometric](https://github.com/jsxgraph/jsxgraph/pull/1020) | Dec 28 |
-| <img src="https://github.com/klinecharts.png?size=40" width="18" height="18"> | klinecharts/KLineChart | [fix: keep the top y-axis tick when stepping by a decimal interval](https://github.com/klinecharts/KLineChart/pull/936) | Dec 28 |
-| <img src="https://github.com/BabylonJS.png?size=40" width="18" height="18"> | BabylonJS/Babylon.js | [Node geometry: let Bevel regroup a material group of any size](https://github.com/BabylonJS/Babylon.js/pull/19534) | Dec 28 |
-| <img src="https://github.com/keplergl.png?size=40" width="18" height="18"> | keplergl/kepler.gl | [fix(layers): find pattern class bounds without spreading the domain](https://github.com/keplergl/kepler.gl/pull/5049) | Dec 28 |
-| <img src="https://github.com/melonjs.png?size=40" width="18" height="18"> | melonjs/melonJS | [Noise: keep perlin and valueCubic samples in [-1, 1]](https://github.com/melonjs/melonJS/pull/2043) | Dec 28 |
-| <img src="https://github.com/chakra-ui.png?size=40" width="18" height="18"> | chakra-ui/zag | [fix(date-picker): number a week row by the ISO week of most of its days](https://github.com/chakra-ui/zag/pull/3842) | Dec 27 |
 
 **Open pull requests**
 
 | | Project | Pull request | Opened | Review |
 |:-:|---|---|---|---|
 | <img src="https://github.com/openclaw.png?size=40" width="18" height="18"> | openclaw/openclaw | [fix: show exported session token totals near a million as 1.0M](https://github.com/openclaw/openclaw/pull/231591) | Dec 23 | Open |
+| <img src="https://github.com/NousResearch.png?size=40" width="18" height="18"> | NousResearch/hermes-agent | [fix(cli): pick the size unit after rounding in log, completion and disk-cleanup labels](https://github.com/NousResearch/hermes-agent/pull/178685) | Dec 29 | Open |
 | <img src="https://github.com/excalidraw.png?size=40" width="18" height="18"> | excalidraw/excalidraw | [fix(editor): don't snap dragged frames to their children's old positions](https://github.com/excalidraw/excalidraw/pull/12166) | Sep 25 | Open |
 | <img src="https://github.com/supabase.png?size=40" width="18" height="18"> | supabase/supabase | [fix(studio): shuffle exit survey reasons without bias](https://github.com/supabase/supabase/pull/55966) | Dec 28 | Open |
 | <img src="https://github.com/Stirling-Tools.png?size=40" width="18" height="18"> | Stirling-Tools/Stirling-PDF | [Fix formatFileSize showing 1024 KB and 1 undefined at unit edges](https://github.com/Stirling-Tools/Stirling-PDF/pull/9404) | Dec 21 | Open |
 | <img src="https://github.com/koala73.png?size=40" width="18" height="18"> | koala73/worldmonitor | [fix(panels): pick the hour/day unit after rounding in freshness and persistence labels](https://github.com/koala73/worldmonitor/pull/12876) | Dec 23 | Open |
 | <img src="https://github.com/koala73.png?size=40" width="18" height="18"> | koala73/worldmonitor | [fix(resilience): sample the persistence parity check uniformly](https://github.com/koala73/worldmonitor/pull/13092) | Dec 28 | Open |
-| <img src="https://github.com/mermaid-js.png?size=40" width="18" height="18"> | mermaid-js/mermaid | [fix(venn): allow identifiers starting with keyword prefixes followed by a hyphen](https://github.com/mermaid-js/mermaid/pull/8561) | Oct 26 | Open |
 
 </details>
 
@@ -37,4 +37,4 @@
 <sub>Click, write a short note if you like, and press <b>Create</b>. A GitHub Action puts your star in the sky within a minute; notes appear once I've read them.</sub></p>
 
 
-<p align="center"><sub>Rebuilt every six hours from the GitHub API by <a href="../build/build.py">build/build.py</a> · last rebuilt Dec 28, 2026 · also in the <a href="../alt/README-classy.md">classy</a> and <a href="../alt/README-retro.md">retro</a> and <a href="../README.md">github</a> editions</sub></p>
+<p align="center"><sub>Rebuilt every six hours from the GitHub API by <a href="../build/build.py">build/build.py</a> · last rebuilt Dec 29, 2026 · also in the <a href="../alt/README-classy.md">classy</a> and <a href="../alt/README-retro.md">retro</a> and <a href="../README.md">github</a> editions</sub></p>
