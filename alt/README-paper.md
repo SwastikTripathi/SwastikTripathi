@@ -11,13 +11,13 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
+| <img src="https://github.com/stark81.png?size=40" width="18" height="18"> | stark81/VutronMusic | [fix(netease): pick the heart mode seed track from the whole playlist](https://github.com/stark81/VutronMusic/pull/446) | Dec 30 |
+| <img src="https://github.com/stark81.png?size=40" width="18" height="18"> | stark81/VutronMusic | [fix(library): pick the total size unit after rounding](https://github.com/stark81/VutronMusic/pull/450) | Dec 30 |
+| <img src="https://github.com/jsxgraph.png?size=40" width="18" height="18"> | jsxgraph/jsxgraph | [Scale the histogram bin edge tolerance with the magnitude of the values](https://github.com/jsxgraph/jsxgraph/pull/1024) | Dec 30 |
 | <img src="https://github.com/Wox-launcher.png?size=40" width="18" height="18"> | Wox-launcher/Wox | [Pick file size unit after rounding so sizes never show 1024 KB](https://github.com/Wox-launcher/Wox/pull/4925) | Dec 30 |
 | <img src="https://github.com/Effect-TS.png?size=40" width="18" height="18"> | Effect-TS/effect | [Fix Prompt.Date skipping a month when the day does not exist in it](https://github.com/Effect-TS/effect/pull/12448) | Dec 30 |
 | <img src="https://github.com/antvis.png?size=40" width="18" height="18"> | antvis/L7 | [fix(draw): measure collinearity by distance in draw constraints](https://github.com/antvis/L7/pull/3150) | Dec 30 |
 | <img src="https://github.com/openfilm.png?size=40" width="18" height="18"> | openfilm/openfilm | [Studio: free space and library file sizes move to the next unit when they round up to it](https://github.com/openfilm/openfilm/pull/946) | Dec 30 |
-| <img src="https://github.com/framework7io.png?size=40" width="18" height="18"> | framework7io/framework7 | [fix(range): snap values to steps counted from min without float noise](https://github.com/framework7io/framework7/pull/4425) | Dec 29 |
-| <img src="https://github.com/jsxgraph.png?size=40" width="18" height="18"> | jsxgraph/jsxgraph | [Count a histogram value on a bin edge in the bin it starts](https://github.com/jsxgraph/jsxgraph/pull/1004) | Dec 29 |
-| <img src="https://github.com/jsxgraph.png?size=40" width="18" height="18"> | jsxgraph/jsxgraph | [Give every value of JessieCode randint the same chance](https://github.com/jsxgraph/jsxgraph/pull/998) | Dec 29 |
 
 **Open pull requests**
 
