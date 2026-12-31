@@ -11,13 +11,13 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
+| <img src="https://github.com/melonjs.png?size=40" width="18" height="18"> | melonjs/melonJS | [inspector-plugin: pick the size unit after rounding, so 1048575 bytes read 1 MB](https://github.com/melonjs/melonJS/pull/2124) | Dec 31 |
 | <img src="https://github.com/GopeedLab.png?size=40" width="18" height="18"> | GopeedLab/gopeed | [fix(ui): pick the size and rate unit after rounding](https://github.com/GopeedLab/gopeed/pull/1893) | Dec 31 |
 | <img src="https://github.com/openclaw.png?size=40" width="18" height="18"> | openclaw/openclaw | [fix: show exported session token totals near a million as 1.0M](https://github.com/openclaw/openclaw/pull/231591) | Dec 31 |
 | <img src="https://github.com/Open-Dev-Society.png?size=40" width="18" height="18"> | Open-Dev-Society/OpenStock | [fix(utils): pick the market cap suffix after rounding](https://github.com/Open-Dev-Society/OpenStock/pull/207) | Dec 30 |
 | <img src="https://github.com/stark81.png?size=40" width="18" height="18"> | stark81/VutronMusic | [fix(netease): pick the heart mode seed track from the whole playlist](https://github.com/stark81/VutronMusic/pull/446) | Dec 30 |
 | <img src="https://github.com/stark81.png?size=40" width="18" height="18"> | stark81/VutronMusic | [fix(library): pick the total size unit after rounding](https://github.com/stark81/VutronMusic/pull/450) | Dec 30 |
 | <img src="https://github.com/jsxgraph.png?size=40" width="18" height="18"> | jsxgraph/jsxgraph | [Scale the histogram bin edge tolerance with the magnitude of the values](https://github.com/jsxgraph/jsxgraph/pull/1024) | Dec 30 |
-| <img src="https://github.com/Wox-launcher.png?size=40" width="18" height="18"> | Wox-launcher/Wox | [Pick file size unit after rounding so sizes never show 1024 KB](https://github.com/Wox-launcher/Wox/pull/4925) | Dec 30 |
 
 **Open pull requests**
 
