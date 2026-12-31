@@ -11,25 +11,25 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
+| <img src="https://github.com/GopeedLab.png?size=40" width="18" height="18"> | GopeedLab/gopeed | [fix(ui): pick the size and rate unit after rounding](https://github.com/GopeedLab/gopeed/pull/1893) | Dec 31 |
+| <img src="https://github.com/openclaw.png?size=40" width="18" height="18"> | openclaw/openclaw | [fix: show exported session token totals near a million as 1.0M](https://github.com/openclaw/openclaw/pull/231591) | Dec 31 |
+| <img src="https://github.com/Open-Dev-Society.png?size=40" width="18" height="18"> | Open-Dev-Society/OpenStock | [fix(utils): pick the market cap suffix after rounding](https://github.com/Open-Dev-Society/OpenStock/pull/207) | Dec 30 |
 | <img src="https://github.com/stark81.png?size=40" width="18" height="18"> | stark81/VutronMusic | [fix(netease): pick the heart mode seed track from the whole playlist](https://github.com/stark81/VutronMusic/pull/446) | Dec 30 |
 | <img src="https://github.com/stark81.png?size=40" width="18" height="18"> | stark81/VutronMusic | [fix(library): pick the total size unit after rounding](https://github.com/stark81/VutronMusic/pull/450) | Dec 30 |
 | <img src="https://github.com/jsxgraph.png?size=40" width="18" height="18"> | jsxgraph/jsxgraph | [Scale the histogram bin edge tolerance with the magnitude of the values](https://github.com/jsxgraph/jsxgraph/pull/1024) | Dec 30 |
 | <img src="https://github.com/Wox-launcher.png?size=40" width="18" height="18"> | Wox-launcher/Wox | [Pick file size unit after rounding so sizes never show 1024 KB](https://github.com/Wox-launcher/Wox/pull/4925) | Dec 30 |
-| <img src="https://github.com/Effect-TS.png?size=40" width="18" height="18"> | Effect-TS/effect | [Fix Prompt.Date skipping a month when the day does not exist in it](https://github.com/Effect-TS/effect/pull/12448) | Dec 30 |
-| <img src="https://github.com/antvis.png?size=40" width="18" height="18"> | antvis/L7 | [fix(draw): measure collinearity by distance in draw constraints](https://github.com/antvis/L7/pull/3150) | Dec 30 |
-| <img src="https://github.com/openfilm.png?size=40" width="18" height="18"> | openfilm/openfilm | [Studio: free space and library file sizes move to the next unit when they round up to it](https://github.com/openfilm/openfilm/pull/946) | Dec 30 |
 
 **Open pull requests**
 
 | | Project | Pull request | Opened | Review |
 |:-:|---|---|---|---|
-| <img src="https://github.com/openclaw.png?size=40" width="18" height="18"> | openclaw/openclaw | [fix: show exported session token totals near a million as 1.0M](https://github.com/openclaw/openclaw/pull/231591) | Dec 23 | Open |
 | <img src="https://github.com/NousResearch.png?size=40" width="18" height="18"> | NousResearch/hermes-agent | [fix(cli): pick the size unit after rounding in log, completion and disk-cleanup labels](https://github.com/NousResearch/hermes-agent/pull/178685) | Dec 29 | Open |
 | <img src="https://github.com/excalidraw.png?size=40" width="18" height="18"> | excalidraw/excalidraw | [fix(editor): don't snap dragged frames to their children's old positions](https://github.com/excalidraw/excalidraw/pull/12166) | Sep 25 | Open |
 | <img src="https://github.com/supabase.png?size=40" width="18" height="18"> | supabase/supabase | [fix(studio): shuffle exit survey reasons without bias](https://github.com/supabase/supabase/pull/55966) | Dec 28 | Open |
 | <img src="https://github.com/Stirling-Tools.png?size=40" width="18" height="18"> | Stirling-Tools/Stirling-PDF | [Fix formatFileSize showing 1024 KB and 1 undefined at unit edges](https://github.com/Stirling-Tools/Stirling-PDF/pull/9404) | Dec 21 | Open |
 | <img src="https://github.com/koala73.png?size=40" width="18" height="18"> | koala73/worldmonitor | [fix(panels): pick the hour/day unit after rounding in freshness and persistence labels](https://github.com/koala73/worldmonitor/pull/12876) | Dec 23 | Open |
 | <img src="https://github.com/koala73.png?size=40" width="18" height="18"> | koala73/worldmonitor | [fix(resilience): sample the persistence parity check uniformly](https://github.com/koala73/worldmonitor/pull/13092) | Dec 28 | Open |
+| <img src="https://github.com/mermaid-js.png?size=40" width="18" height="18"> | mermaid-js/mermaid | [fix(venn): allow identifiers starting with keyword prefixes followed by a hyphen](https://github.com/mermaid-js/mermaid/pull/8561) | Oct 26 | Open |
 
 </details>
 
@@ -37,4 +37,4 @@
 <sub>Click, write a short note if you like, and press <b>Create</b>. A GitHub Action puts your star in the sky within a minute; notes appear once I've read them.</sub></p>
 
 
-<p align="center"><sub>Rebuilt every six hours from the GitHub API by <a href="../build/build.py">build/build.py</a> · last rebuilt Dec 30, 2026 · also in the <a href="../alt/README-classy.md">classy</a> and <a href="../alt/README-retro.md">retro</a> and <a href="../README.md">github</a> editions</sub></p>
+<p align="center"><sub>Rebuilt every six hours from the GitHub API by <a href="../build/build.py">build/build.py</a> · last rebuilt Dec 31, 2026 · also in the <a href="../alt/README-classy.md">classy</a> and <a href="../alt/README-retro.md">retro</a> and <a href="../README.md">github</a> editions</sub></p>
