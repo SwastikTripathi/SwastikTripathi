@@ -11,13 +11,13 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
+| <img src="https://github.com/zhayujie.png?size=40" width="18" height="18"> | zhayujie/CowAgent | [fix(mobile): move file sizes to the next unit when rounding reaches 1024](https://github.com/zhayujie/CowAgent/pull/4894) | Jan 1 |
+| <img src="https://github.com/TriliumNext.png?size=40" width="18" height="18"> | TriliumNext/Trilium | [fix(export): escape a hash run at the end of a heading in Markdown](https://github.com/TriliumNext/Trilium/pull/12833) | Dec 31 |
+| <img src="https://github.com/TriliumNext.png?size=40" width="18" height="18"> | TriliumNext/Trilium | [fix(export): keep underscores in bare URLs unescaped in Markdown](https://github.com/TriliumNext/Trilium/pull/12817) | Dec 31 |
 | <img src="https://github.com/melonjs.png?size=40" width="18" height="18"> | melonjs/melonJS | [inspector-plugin: pick the size unit after rounding, so 1048575 bytes read 1 MB](https://github.com/melonjs/melonJS/pull/2124) | Dec 31 |
 | <img src="https://github.com/GopeedLab.png?size=40" width="18" height="18"> | GopeedLab/gopeed | [fix(ui): pick the size and rate unit after rounding](https://github.com/GopeedLab/gopeed/pull/1893) | Dec 31 |
 | <img src="https://github.com/openclaw.png?size=40" width="18" height="18"> | openclaw/openclaw | [fix: show exported session token totals near a million as 1.0M](https://github.com/openclaw/openclaw/pull/231591) | Dec 31 |
 | <img src="https://github.com/Open-Dev-Society.png?size=40" width="18" height="18"> | Open-Dev-Society/OpenStock | [fix(utils): pick the market cap suffix after rounding](https://github.com/Open-Dev-Society/OpenStock/pull/207) | Dec 30 |
-| <img src="https://github.com/stark81.png?size=40" width="18" height="18"> | stark81/VutronMusic | [fix(netease): pick the heart mode seed track from the whole playlist](https://github.com/stark81/VutronMusic/pull/446) | Dec 30 |
-| <img src="https://github.com/stark81.png?size=40" width="18" height="18"> | stark81/VutronMusic | [fix(library): pick the total size unit after rounding](https://github.com/stark81/VutronMusic/pull/450) | Dec 30 |
-| <img src="https://github.com/jsxgraph.png?size=40" width="18" height="18"> | jsxgraph/jsxgraph | [Scale the histogram bin edge tolerance with the magnitude of the values](https://github.com/jsxgraph/jsxgraph/pull/1024) | Dec 30 |
 
 **Open pull requests**
 
@@ -37,4 +37,4 @@
 <sub>Click, write a short note if you like, and press <b>Create</b>. A GitHub Action puts your star in the sky within a minute; notes appear once I've read them.</sub></p>
 
 
-<p align="center"><sub>Rebuilt every six hours from the GitHub API by <a href="../build/build.py">build/build.py</a> · last rebuilt Dec 31, 2026 · also in the <a href="../alt/README-classy.md">classy</a> and <a href="../alt/README-retro.md">retro</a> and <a href="../README.md">github</a> editions</sub></p>
+<p align="center"><sub>Rebuilt every six hours from the GitHub API by <a href="../build/build.py">build/build.py</a> · last rebuilt Jan 1, 2027 · also in the <a href="../alt/README-classy.md">classy</a> and <a href="../alt/README-retro.md">retro</a> and <a href="../README.md">github</a> editions</sub></p>
