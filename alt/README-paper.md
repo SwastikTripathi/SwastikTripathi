@@ -11,13 +11,13 @@
 
 | | Project | Pull request | Merged |
 |:-:|---|---|---|
-| <img src="https://github.com/zhayujie.png?size=40" width="18" height="18"> | zhayujie/CowAgent | [fix(mobile): move file sizes to the next unit when rounding reaches 1024](https://github.com/zhayujie/CowAgent/pull/4894) | Jan 1 |
-| <img src="https://github.com/TriliumNext.png?size=40" width="18" height="18"> | TriliumNext/Trilium | [fix(export): escape a hash run at the end of a heading in Markdown](https://github.com/TriliumNext/Trilium/pull/12833) | Dec 31 |
-| <img src="https://github.com/TriliumNext.png?size=40" width="18" height="18"> | TriliumNext/Trilium | [fix(export): keep underscores in bare URLs unescaped in Markdown](https://github.com/TriliumNext/Trilium/pull/12817) | Dec 31 |
-| <img src="https://github.com/melonjs.png?size=40" width="18" height="18"> | melonjs/melonJS | [inspector-plugin: pick the size unit after rounding, so 1048575 bytes read 1 MB](https://github.com/melonjs/melonJS/pull/2124) | Dec 31 |
-| <img src="https://github.com/GopeedLab.png?size=40" width="18" height="18"> | GopeedLab/gopeed | [fix(ui): pick the size and rate unit after rounding](https://github.com/GopeedLab/gopeed/pull/1893) | Dec 31 |
-| <img src="https://github.com/openclaw.png?size=40" width="18" height="18"> | openclaw/openclaw | [fix: show exported session token totals near a million as 1.0M](https://github.com/openclaw/openclaw/pull/231591) | Dec 31 |
-| <img src="https://github.com/Open-Dev-Society.png?size=40" width="18" height="18"> | Open-Dev-Society/OpenStock | [fix(utils): pick the market cap suffix after rounding](https://github.com/Open-Dev-Society/OpenStock/pull/207) | Dec 30 |
+| <img src="https://github.com/TriliumNext.png?size=40" width="18" height="18"> | TriliumNext/Trilium | [fix(export): write emphasis inside a word with asterisks in Markdown](https://github.com/TriliumNext/Trilium/pull/12840) | Jan 1 |
+| <img src="https://github.com/TriliumNext.png?size=40" width="18" height="18"> | TriliumNext/Trilium | [fix(export): escape runs of tildes in Markdown text](https://github.com/TriliumNext/Trilium/pull/13060) | Jan 1 |
+| <img src="https://github.com/HKUDS.png?size=40" width="18" height="18"> | HKUDS/DeepTutor | [fix: move file sizes to the next unit when rounding reaches 1024](https://github.com/HKUDS/DeepTutor/pull/4063) | Jan 1 |
+| <img src="https://github.com/TriliumNext.png?size=40" width="18" height="18"> | TriliumNext/Trilium | [fix(export): join touching inline elements of the same kind in Markdown](https://github.com/TriliumNext/Trilium/pull/13061) | Jan 1 |
+| <img src="https://github.com/Wox-launcher.png?size=40" width="18" height="18"> | Wox-launcher/Wox | [fix(converter): add whole years to instants as calendar years](https://github.com/Wox-launcher/Wox/pull/4936) | Jan 1 |
+| <img src="https://github.com/Wox-launcher.png?size=40" width="18" height="18"> | Wox-launcher/Wox | [fix(converter): clamp month offsets on instants to the end of the month](https://github.com/Wox-launcher/Wox/pull/4935) | Jan 1 |
+| <img src="https://github.com/apexcharts.png?size=40" width="18" height="18"> | apexcharts/apexcharts.js | [fix(area): measure stacked area band spans without spreading every point](https://github.com/apexcharts/apexcharts.js/pull/5492) | Jan 1 |
 
 **Open pull requests**
 
